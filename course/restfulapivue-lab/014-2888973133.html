@@ -32,19 +32,19 @@
 
   <!-- feed -->
   <!-- 页面元数据 -->
-  <title>Wayne&#39;s 教室日誌</title>
+  <title>實驗 14：Vuetify 01｜庫存管理系統 - Wayne&#39;s 教室日誌</title>
   <meta name="keywords" content="null">
   <meta desc name="description" content="Recording the daily code snippets produced from work and research. - Wayne Chang - Wayne&#39;s 教室日誌">
   
 <meta property="og:type" content="website">
-<meta property="og:title" content="Wayne&#39;s 教室日誌">
+<meta property="og:title" content="實驗 14：Vuetify 01｜庫存管理系統">
 <meta property="og:url" content="https://keoinn.github.io/course/restfulapivue-lab/014-2888973133.html">
 <meta property="og:site_name" content="Wayne&#39;s 教室日誌">
-<meta property="og:description" content="Recording the daily code snippets produced from work and research.">
+<meta property="og:description" content="從空資料夾做出賣場庫存的第一頁。用 Vuetify CLI 建立 JavaScript 專案 shopee-inventory-dashboard，跑起開發伺服器，再補上環境檔的 Git 忽略和 Prettier。最後改三個地方：分頁標題、上方工具列、首頁卡片。課堂約 20 分鐘。 目錄  學習目標 開始之前 步驟 1：用 Vuetify CLI 建立專案 步驟 2：確認套件指令，並設定 Git、">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png">
-<meta property="article:published_time" content="2026-11-20T14:00:16.150Z">
-<meta property="article:modified_time" content="2026-11-20T14:00:09.335Z">
+<meta property="article:published_time" content="2026-12-11T17:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-11T17:59:19.164Z">
 <meta property="article:author" content="Wayne Chang">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png">
@@ -3266,7 +3266,7 @@ document.addEventListener('DOMContentLoaded', function () {
     root: "/",
     debug: "env",
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/image/2659360.svg","topic":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/10433048.png","project":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/2779789.png","banner":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/banner/books.jpg","loading":"https://api.iconify.design/eos-icons:three-dots-loading.svg?color=%231cd0fd","image_onerror":"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2rem' height='2rem' viewBox='0 0 24 24'%3E%3C!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --%3E%3Cpath fill='%23F44336' d='M22 12.698c-.002 1.47-.013 2.718-.096 3.743c-.097 1.19-.296 2.184-.74 3.009a4.2 4.2 0 0 1-.73.983c-.833.833-1.893 1.21-3.237 1.39C15.884 22 14.2 22 12.053 22h-.106c-2.148 0-3.83 0-5.144-.177c-1.343-.18-2.404-.557-3.236-1.39c-.738-.738-1.12-1.656-1.322-2.795c-.2-1.12-.236-2.512-.243-4.241Q1.999 12.737 2 12v-.054c0-2.148 0-3.83.177-5.144c.18-1.343.557-2.404 1.39-3.236s1.893-1.21 3.236-1.39c1.168-.157 2.67-.175 4.499-.177a.697.697 0 1 1 0 1.396c-1.855.002-3.234.018-4.313.163c-1.189.16-1.906.464-2.436.994S3.72 5.8 3.56 6.99C3.397 8.2 3.395 9.788 3.395 12v.784l.932-.814a2.14 2.14 0 0 1 2.922.097l3.99 3.99a1.86 1.86 0 0 0 2.385.207l.278-.195a2.79 2.79 0 0 1 3.471.209l2.633 2.37c.265-.557.423-1.288.507-2.32c.079-.972.09-2.152.091-3.63a.698.698 0 0 1 1.396 0' opacity='.5'/%3E%3Cpath fill='%23F44336' fill-rule='evenodd' d='M17.5 11c-2.121 0-3.182 0-3.841-.659S13 8.621 13 6.5s0-3.182.659-3.841S15.379 2 17.5 2s3.182 0 3.841.659S22 4.379 22 6.5s0 3.182-.659 3.841S19.621 11 17.5 11m-1.47-7.03a.75.75 0 1 0-1.06 1.06l1.47 1.47l-1.47 1.47a.75.75 0 0 0 1.06 1.06l1.47-1.47l1.47 1.47a.75.75 0 1 0 1.06-1.06L18.56 6.5l1.47-1.47a.75.75 0 0 0-1.06-1.06L17.5 5.44z' clip-rule='evenodd'/%3E%3C/svg%3E"},
-    lastupdate: new Date(1796914497305),
+    lastupdate: new Date(1797015814184),
     scroll_behavior: "smooth",
     cdn: {
       jquery: "https://unpkg.com/jquery@3.7.1/dist/jquery.min.js",
@@ -3336,7 +3336,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 
-    <script type="application/ld+json">[{"@context":"http://schema.org","@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},{"@context":"http://schema.org","@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","sameAs":["https://github.com/volantis-x"],"description":"Recording the daily code snippets produced from work and research."},{"@context":"http://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://keoinn.github.io/","name":"Wayne's 教室日誌"}}]},{"@context":"http://schema.org","@type":"WebSite","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","keywords":null,"description":"Recording the daily code snippets produced from work and research.","author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","description":"Recording the daily code snippets produced from work and research."},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"potentialAction":{"@type":"SearchAction","name":"Site Search","target":{"@type":"EntryPoint","urlTemplate":"https://keoinn.github.io?s={search_term_string}"},"query-input":"required name=search_term_string"}},{"@context":"http://schema.org","@type":"BlogPosting","description":"Recording the daily code snippets produced from work and research.","inLanguage":"zh-TW","mainEntityOfPage":{"@type":"WebPage","@id":"https://keoinn.github.io/course/restfulapivue-lab/014-2888973133.html"},"author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/"},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"url":"https://keoinn.github.io/course/restfulapivue-lab/014-2888973133.html","wordCount":0,"datePublished":"2026-11-20T14:00:16.150Z","dateModified":"2026-11-20T14:00:09.335Z","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}}]</script>
+    <script type="application/ld+json">[{"@context":"http://schema.org","@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},{"@context":"http://schema.org","@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","sameAs":["https://github.com/volantis-x"],"description":"Recording the daily code snippets produced from work and research."},{"@context":"http://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://keoinn.github.io/","name":"Wayne's 教室日誌"}}]},{"@context":"http://schema.org","@type":"WebSite","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","keywords":null,"description":"Recording the daily code snippets produced from work and research.","author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","description":"Recording the daily code snippets produced from work and research."},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"potentialAction":{"@type":"SearchAction","name":"Site Search","target":{"@type":"EntryPoint","urlTemplate":"https://keoinn.github.io?s={search_term_string}"},"query-input":"required name=search_term_string"}},{"@context":"http://schema.org","@type":"BlogPosting","headline":"實驗 14：Vuetify 01｜庫存管理系統","description":"Recording the daily code snippets produced from work and research.","inLanguage":"zh-TW","mainEntityOfPage":{"@type":"WebPage","@id":"https://keoinn.github.io/course/restfulapivue-lab/014-2888973133.html"},"author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/"},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"url":"https://keoinn.github.io/course/restfulapivue-lab/014-2888973133.html","wordCount":0,"datePublished":"2026-12-11T17:00:00.000Z","dateModified":"2026-12-11T17:59:19.164Z","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}}]</script>
   <!-- import head_end begin -->
   <!-- import head_end end -->
   <!-- Custom Files headEnd begin-->
@@ -4014,7 +4014,7 @@ document.addEventListener('DOMContentLoaded', function () {
     <meta itemprop="name" content="Wayne&#39;s 教室日誌">
   </span>
   <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-    <meta itemprop="name" content="Wayne&#39;s 教室日誌">
+    <meta itemprop="name" content="實驗 14：Vuetify 01｜庫存管理系統">
     <meta itemprop="description" content="Recording the daily code snippets produced from work and research.">
   </span>
   <!-- 文章顶部元信息：标题、作者、日期等（复用子模板） -->
@@ -4026,10 +4026,61 @@ document.addEventListener('DOMContentLoaded', function () {
     
     
     
-      <h1 class="hidden" itemprop="name headline">
-        2026年11月20日
+      <h1 class="title allow-select" itemprop="name headline">
+        實驗 14：Vuetify 01｜庫存管理系統
       </h1>
     
+    
+    <div class='new-meta-box'>
+      
+        
+          
+<div class='new-meta-item author' itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <a itemprop="url" class='author' href="https://keoinn.github.io/" rel="nofollow" alt="author">
+    <img itemprop="image" src="https://gcore.jsdelivr.net/gh/keoinn/personalcdn/images/assets/avatars/cb_avatar.webp" class="lazyload" data-srcset="https://gcore.jsdelivr.net/gh/keoinn/personalcdn/images/assets/avatars/cb_avatar.webp" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="author">
+    <p itemprop="name">Wayne Chang</p>
+  </a>
+</div>
+
+        
+      
+        
+          
+
+
+        
+      
+        
+          <div class="new-meta-item date" itemprop="dateCreated datePublished" datetime="2026-12-12T01:00:00+08:00">
+  <a class='notlink'>
+    <i class="fa-solid fa-calendar-alt fa-fw" aria-hidden="true"></i>
+    <p>發表於：2026年12月12日</p>
+  </a>
+</div>
+
+        
+      
+        
+          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-12-12T01:59:19+08:00">
+  <a class='notlink'>
+    <i class="fa-solid fa-edit fa-fw" aria-hidden="true"></i>
+    <p>更新於：2026年12月12日</p>
+  </a>
+</div>
+
+        
+      
+        
+          
+
+
+
+        
+      
+      <!-- Custom Files topMeta begin-->
+      
+      <!-- Custom Files topMeta end-->
+    </div>
     
   </div>
 
@@ -4038,7 +4089,194 @@ document.addEventListener('DOMContentLoaded', function () {
   <div id="layoutHelper-page-plugins"></div>
   <!-- 文章核心内容区 -->
   <div id="post-body" itemprop="articleBody">
-    
+    <p>從空資料夾做出賣場庫存的第一頁。用 Vuetify CLI 建立 JavaScript 專案 <code>shopee-inventory-dashboard</code>，跑起開發伺服器，再補上環境檔的 Git 忽略和 Prettier。最後改三個地方：分頁標題、上方工具列、首頁卡片。課堂約 20 分鐘。</p>
+<p><strong>目錄</strong></p>
+<ul>
+<li><a href="#%E5%AD%B8%E7%BF%92%E7%9B%AE%E6%A8%99">學習目標</a></li>
+<li><a href="#%E9%96%8B%E5%A7%8B%E4%B9%8B%E5%89%8D">開始之前</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-1%EF%BC%9A%E7%94%A8-Vuetify-CLI-%E5%BB%BA%E7%AB%8B%E5%B0%88%E6%A1%88">步驟 1：用 Vuetify CLI 建立專案</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-2%EF%BC%9A%E7%A2%BA%E8%AA%8D%E5%A5%97%E4%BB%B6%E6%8C%87%E4%BB%A4%EF%BC%8C%E4%B8%A6%E8%A8%AD%E5%AE%9A-Git%E3%80%81ESLint-%E8%88%87-Prettier">步驟 2：確認套件指令，並設定 Git、ESLint 與 Prettier</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-3%EF%BC%9A%E4%BF%AE%E6%94%B9%E7%B6%B2%E9%A0%81%E8%AA%9E%E8%A8%80%E5%92%8C%E6%A8%99%E9%A1%8C">步驟 3：修改網頁語言和標題</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-4%EF%BC%9A%E5%8A%A0%E5%85%A5%E8%B3%A3%E5%A0%B4%E5%B7%A5%E5%85%B7%E5%88%97">步驟 4：加入賣場工具列</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-5%EF%BC%9A%E6%8A%8A%E5%B1%95%E7%A4%BA%E9%A6%96%E9%A0%81%E6%94%B9%E6%88%90%E5%BA%AB%E5%AD%98%E5%B7%A5%E5%85%B7%E9%A6%96%E9%A0%81">步驟 5：把展示首頁改成庫存工具首頁</a></li>
+<li><a href="#%E5%B8%B8%E8%A6%8B%E7%8B%80%E6%B3%81">常見狀況</a></li>
+<li><a href="#%E5%AE%8C%E6%88%90">完成</a></li>
+</ul>
+<h2 id="學習目標"><a href="#學習目標" class="headerlink" title="學習目標"></a>學習目標</h2><ol>
+<li>用 Vuetify CLI 建立 JavaScript 專案。問答照這份實驗選，再用 <code>npm run dev</code> 打開 Vuetify 首頁。</li>
+<li><code>package.json</code> 記套件與指令，<code>package-lock.json</code> 記這次實際裝到的版本，<code>.gitignore</code> 列出不進 Git 的檔案。</li>
+<li>ESLint 查程式規則，Prettier 管縮排、引號和換行。跟排版衝突的規則關掉，<code>eslint-config-prettier</code> 放在設定的最後。</li>
+<li>頁面是這樣載入的：<code>index.html</code> → <code>src/main.js</code> → <code>src/App.vue</code> → <code>src/pages/index.vue</code>。</li>
+<li>做出庫存工具首頁。分頁標題、上方工具列、首頁卡片都換成青禾配件的文字。</li>
+</ol>
+<h2 id="開始之前"><a href="#開始之前" class="headerlink" title="開始之前"></a>開始之前</h2><p>電腦要有 Node.js <strong>22.23.3</strong>、npm <strong>10.9.9</strong>、Git、VS Code（或其他能編輯 Vue 的編輯器）、Chrome。</p>
+<p>VS Code 啟用這幾個擴充功能：<strong>Vue - Official</strong>、<strong>ESLint</strong>、<strong>Prettier - Code formatter</strong>。Prettier 的設定檔留到步驟 2 再寫。</p>
+<p>教材 Repository 和作品分開放。兩邊各開一個 VS Code，不要在教材那個視窗裡建這個專案。</p>
+<p>開一個終端機，對一下版號：</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">node -v</span><br><span class="line">npm -v</span><br></pre></td></tr></table></figure>
+
+<p><code>node -v</code> 是 <code>v22.23.3</code>，<code>npm -v</code> 是 <code>10.9.9</code>，再進步驟 1。</p>
+<h2 id="步驟-1：用-Vuetify-CLI-建立專案"><a href="#步驟-1：用-Vuetify-CLI-建立專案" class="headerlink" title="步驟 1：用 Vuetify CLI 建立專案"></a>步驟 1：用 Vuetify CLI 建立專案</h2><p>進到你要放作品的資料夾。這一層還沒有 <code>shopee-inventory-dashboard</code>。若已經有做到一半的同名資料夾，不要覆寫，換一個空的位置重做。</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm create vuetify@latest -- --no-typescript</span><br></pre></td></tr></table></figure>
+
+<p><code>--</code> 把後面的參數交給 Vuetify CLI。<code>--no-typescript</code> 讓腳手架產生 JavaScript 專案。方向鍵移動選項，空白鍵可同時勾多個功能，Enter 確認。</p>
+<p>還沒下載過建立工具時，會先問 <code>Ok to proceed?</code>，輸入 <code>y</code>。</p>
+<p>這次實作時畫面是 <strong>Create Vuetify v3.2.1</strong>。以後的 <code>@latest</code> 可能換成別的版本，問題也可能不一樣。要重現同一支 CLI，把 <code>@latest</code> 改成 <code>@3.2.1</code>：</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm create vuetify@3.2.1 -- --no-typescript</span><br></pre></td></tr></table></figure>
+
+<p>畫面上的 v3.2.1 是建立工具的版本。專案裡 Vuetify 套件的版本，要等資料夾生出來，打開 <code>package.json</code> 或 <code>package-lock.json</code> 才看得到。</p>
+<p>依這個表回答：</p>
+<table>
+<thead>
+<tr>
+<th>CLI 問題</th>
+<th>選擇</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Project name</td>
+<td><code>shopee-inventory-dashboard</code></td>
+</tr>
+<tr>
+<td>Which framework would you like to use?</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td>Which CSS framework?</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Select features to install</td>
+<td>ESLint、Router、MCP、Pinia、I18n</td>
+</tr>
+<tr>
+<td>Which router would you like to use?</td>
+<td>Vue Router (File-based)</td>
+</tr>
+<tr>
+<td>Do you want to install dependencies?</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Which package manager would you like to use?</td>
+<td>npm</td>
+</tr>
+<tr>
+<td>Do you want to save these settings as a preset?</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Preset name (display name)</td>
+<td><code>normal</code></td>
+</tr>
+<tr>
+<td>Preset “normal” already exists. Do you want to overwrite it?</td>
+<td>只有同名 preset 已經在才會出現。要更新舊的就選 Yes，想留著舊的就改一個名字</td>
+</tr>
+</tbody></table>
+<p><strong>Which CSS framework?</strong> 選 None，是不另外裝 Tailwind 這類 CSS framework。Vuetify 還在。</p>
+<p>功能那一題是複選。五個都要勾：ESLint、Router、MCP、Pinia、I18n。Router 下一題要選 <strong>Vue Router (File-based)</strong>。選錯路由，後面的 <code>src/pages/index.vue</code> 就不會對到首頁。</p>
+<p>預期先看到 <code>Converted to JavaScript</code>，接著 <code>Dependencies installed!</code>，以及 <code>shopee-inventory-dashboard has been generated</code>。走完時，終端機還會先後出現 <code>Template downloaded</code>、<code>Configuration applied</code>。CLI 把 <code>normal</code> 存在使用者家目錄的 <code>.vuetify/create/presets/normal.json</code>。下次可以用 <code>--preset normal</code> 沿用這組答案。</p>
+<p>進入專案，用 VS Code 打開：</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cd</span> shopee-inventory-dashboard</span><br><span class="line">code .</span><br></pre></td></tr></table></figure>
+
+<p>終端機找不到 <code>code</code> 時，在 VS Code 命令面板執行 <strong>Shell Command: Install ‘code’ command in PATH</strong>（macOS）。Windows 若安裝時有勾選加入 PATH，關掉終端機再打開就能用。裝好之後要新開一個終端機再試。</p>
+<p>在 VS Code 選 <strong>終端機 → 新增終端機</strong>。確認目前在 <code>shopee-inventory-dashboard</code> 根目錄，也就是看得到 <code>package.json</code> 的那一層。執行：</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm run dev</span><br></pre></td></tr></table></figure>
+
+<p>打開終端機印出的 <strong>Local</strong> 網址，確認 Vuetify 的展示首頁有載入。這個終端機留著。後面存檔，瀏覽器會跟著更新。練習結束再回到這個終端機按 <strong>Ctrl+C</strong>。</p>
+<h2 id="步驟-2：確認套件指令，並設定-Git、ESLint-與-Prettier"><a href="#步驟-2：確認套件指令，並設定-Git、ESLint-與-Prettier" class="headerlink" title="步驟 2：確認套件指令，並設定 Git、ESLint 與 Prettier"></a>步驟 2：確認套件指令，並設定 Git、ESLint 與 Prettier</h2><p>打開檔案時對一下這幾份。<code>package.json</code> 裡是套件和 npm scripts。<code>package-lock.json</code> 鎖的是這次真正裝到的版本。Git 會收原始碼、設定和 lockfile。不該收的，寫在 <code>.gitignore</code>。</p>
+<p>打開根目錄的 <code>package.json</code>，在 <code>scripts</code> 找到 <code>dev</code>、<code>lint</code>、<code>build</code>。三個分別用來啟動 Vite、檢查程式、建置作品。這一步只讀，先不要執行 <code>lint</code> 和 <code>build</code>。Vite 的外掛設定在 <code>vite.config.mjs</code>。這次腳手架已經帶 ESLint。Prettier，以及會跟它衝突的規則，下面一起裝。</p>
+<p>再看根目錄的 <code>.gitignore</code>，確認已有 <code>node_modules</code> 和 <code>dist</code>。缺了哪一行就只補那一行，已經有的不要再貼一次。</p>
+<h3 id="補上環境檔的-Git-忽略"><a href="#補上環境檔的-Git-忽略" class="headerlink" title="補上環境檔的 Git 忽略"></a>補上環境檔的 Git 忽略</h3><p>既有的 <code>*.local</code> 會排除 <code>.env.local</code>。單獨的 <code>.env</code> 要另外一條。環境檔可能有本機設定或憑證。</p>
+<p>保留原來的 <code>.gitignore</code>，在末尾加上這段。<code>.env.example</code> 可以留欄位名稱和沒有敏感性的範例值，所以用 <code>!.env.example</code> 把它加回來。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"># Environment files</span><br><span class="line">.env</span><br><span class="line">.env.*</span><br><span class="line">!.env.example</span><br></pre></td></tr></table></figure>
+
+<p>作品若已經初始化 Git，執行：</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git check-ignore -v .<span class="built_in">env</span> .env.production</span><br></pre></td></tr></table></figure>
+
+<p>兩個檔名要各自對到一條忽略規則。已經被 Git 追蹤的檔案，寫進 <code>.gitignore</code> 不會自動取消追蹤。這份實驗先不要去動那些已經被追蹤的檔。</p>
+<h3 id="安裝並設定-ESLint-與-Prettier"><a href="#安裝並設定-ESLint-與-Prettier" class="headerlink" title="安裝並設定 ESLint 與 Prettier"></a>安裝並設定 ESLint 與 Prettier</h3><p>ESLint 查規則，Prettier 管縮排、引號和換行。這次是 JavaScript，所以 <code>ts: false</code>。<code>stylistic: false</code> 把 Vuetify 自帶的排版規則關掉，最後再載入 <code>eslint-config-prettier/flat</code>，讓它蓋過會衝突的規則。<a target="_blank" rel="noopener" href="https://github.com/prettier/eslint-config-prettier#installation">eslint-config-prettier 的安裝說明</a></p>
+<p>開發伺服器那個終端機留著。安裝套件時，在 VS Code 再新增一個終端機，確認目前在專案根目錄：</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm install -D prettier eslint-config-prettier</span><br></pre></td></tr></table></figure>
+
+<p>接著把根目錄的 <code>eslint.config.js</code> 改成：</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> vuetify <span class="keyword">from</span> <span class="string">&#x27;eslint-config-vuetify&#x27;</span></span><br><span class="line"><span class="keyword">import</span> eslintConfigPrettier <span class="keyword">from</span> <span class="string">&#x27;eslint-config-prettier/flat&#x27;</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">default</span> <span class="title function_">vuetify</span>(</span><br><span class="line">  &#123;</span><br><span class="line">    <span class="attr">ts</span>: <span class="literal">false</span>,</span><br><span class="line">    <span class="attr">stylistic</span>: <span class="literal">false</span>, <span class="comment">// 關閉內建風格檢查，完全交給 Prettier 處理</span></span><br><span class="line">  &#125;,</span><br><span class="line">  eslintConfigPrettier, <span class="comment">// 必須放在最後面以覆蓋所有排版衝突規則</span></span><br><span class="line">)</span><br></pre></td></tr></table></figure>
+
+<p>同一層建立 <code>.prettierrc</code>。若先前已有 <code>.prettierrc.json</code>，把它重新命名成 <code>.prettierrc</code> 再更新內容。這份用單引號、四個空格縮排，JavaScript 陳述式結尾不加分號。</p>
+<figure class="highlight json"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="punctuation">&#123;</span></span><br><span class="line">  <span class="attr">&quot;semi&quot;</span><span class="punctuation">:</span> <span class="literal"><span class="keyword">false</span></span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;singleQuote&quot;</span><span class="punctuation">:</span> <span class="literal"><span class="keyword">true</span></span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;tabWidth&quot;</span><span class="punctuation">:</span> <span class="number">4</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;useTabs&quot;</span><span class="punctuation">:</span> <span class="literal"><span class="keyword">false</span></span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br></pre></td></tr></table></figure>
+
+<p>先檢查目前的元件和首頁，先不要 <code>--write</code>。首頁會在步驟 5 整份換掉，寫回檔案留到那時候。</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">npm run lint -- src/App.vue src/pages/index.vue</span><br><span class="line">npx prettier src/pages/index.vue --check</span><br></pre></td></tr></table></figure>
+
+<p><code>--check</code> 若指出格式不同，先記下來即可。</p>
+<p>VS Code 要用 <strong>Format Document</strong> 時，確認已安裝 <strong>Prettier - Code formatter</strong>，再用 <strong>Format Document With…</strong> 選 Prettier。終端機的 lint 已通過、編輯器還顯示舊提示時，在命令面板執行 <strong>ESLint: Restart ESLint Server</strong>。</p>
+<h2 id="步驟-3：修改網頁語言和標題"><a href="#步驟-3：修改網頁語言和標題" class="headerlink" title="步驟 3：修改網頁語言和標題"></a>步驟 3：修改網頁語言和標題</h2><p>Vite 先讀專案根目錄的 <code>index.html</code>。裡面的 <code>&lt;div id=&quot;app&quot;&gt;&lt;/div&gt;</code> 是 Vue 掛載的位置。<code>src/main.js</code> 建立 Vue 應用、註冊外掛，再用 <code>mount(&#39;#app&#39;)</code> 把 <code>App.vue</code> 顯示在這個位置。<code>lang</code> 標示頁面的主要語言，<code>&lt;title&gt;</code> 是瀏覽器分頁的名稱。</p>
+<p>打開根目錄的 <code>index.html</code>，只改下面兩行。掛載節點和指向 <code>/src/main.js</code> 的 script 留著。</p>
+<figure class="highlight html"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">html</span> <span class="attr">lang</span>=<span class="string">&quot;zh-Hant&quot;</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<figure class="highlight html"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">title</span>&gt;</span>青禾配件｜賣場庫存<span class="tag">&lt;/<span class="name">title</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<p>存檔後看 <code>src/main.js</code>。<code>mount(&#39;#app&#39;)</code> 仍要對到 <code>index.html</code> 的 <code>id=&quot;app&quot;</code>。</p>
+<h2 id="步驟-4：加入賣場工具列"><a href="#步驟-4：加入賣場工具列" class="headerlink" title="步驟 4：加入賣場工具列"></a>步驟 4：加入賣場工具列</h2><p>Vue 單檔元件把模板和程式寫在同一個 <code>.vue</code> 檔。<code>src/App.vue</code> 是整個應用的共用外殼。<code>v-app</code> 包住應用，<code>v-app-bar</code> 是上方工具列，<code>v-main</code> 放主要內容。Router 把目前頁面畫在 <code>router-view</code>。換頁時，共用的工具列留在原位。</p>
+<p>打開 <code>src/App.vue</code>，在原本的 <code>v-app</code> 裡、<code>v-main</code> 前面加一行 <code>v-app-bar</code>。模板改成：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;v-app&gt;</span><br><span class="line">    &lt;v-app-bar title=&quot;青禾配件｜賣場庫存&quot; /&gt;</span><br><span class="line"></span><br><span class="line">    &lt;v-main&gt;</span><br><span class="line">      &lt;router-view /&gt;</span><br><span class="line">    &lt;/v-main&gt;</span><br><span class="line">  &lt;/v-app&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+
+<p><code>router-view</code> 留在 <code>v-main</code> 裡。各頁的內容寫在 <code>src/pages/</code>。每頁都看得到的工具列寫在 <code>App.vue</code>。</p>
+<h2 id="步驟-5：把展示首頁改成庫存工具首頁"><a href="#步驟-5：把展示首頁改成庫存工具首頁" class="headerlink" title="步驟 5：把展示首頁改成庫存工具首頁"></a>步驟 5：把展示首頁改成庫存工具首頁</h2><p>建立專案時選了 File-based Router，所以 <code>src/pages/index.vue</code> 對應首頁 <code>/</code>。原本這一頁透過 <code>HelloWorld</code> 顯示 Vuetify 的展示內容。</p>
+<p>首頁改用 <code>v-container</code> 控制寬度和間距，再用 <code>v-card</code> 放一張資訊卡。<code>title</code> 和 <code>text</code> 是傳給卡片的 props。</p>
+<p>用下面這份取代 <code>src/pages/index.vue</code>。只給展示頁用的 <code>HelloWorld</code> import 一起拿掉。<code>src/components/HelloWorld.vue</code> 先留著，之後若要對照原本的展示頁再打開。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;v-container class=&quot;py-8&quot;&gt;</span><br><span class="line">    &lt;v-card</span><br><span class="line">      text=&quot;在這裡查看商品與庫存狀況。&quot;</span><br><span class="line">      title=&quot;歡迎使用庫存工具&quot;</span><br><span class="line">    /&gt;</span><br><span class="line">  &lt;/v-container&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+
+<p>存檔後在瀏覽器對一下三個地方：分頁標題來自 <code>index.html</code>，所有頁面共用的工具列在 <code>App.vue</code>，首頁卡片在 <code>src/pages/index.vue</code>。要改卡片文字時，打開的是 <code>src/pages/index.vue</code>。</p>
+<p>接著用步驟 2 的 Prettier 寫回首頁，再檢查一次：</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">npx prettier src/pages/index.vue --write</span><br><span class="line">npx prettier src/pages/index.vue --check</span><br></pre></td></tr></table></figure>
+
+<h2 id="常見狀況"><a href="#常見狀況" class="headerlink" title="常見狀況"></a>常見狀況</h2><table>
+<thead>
+<tr>
+<th>現象</th>
+<th>處理方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>問答和上面的表不一樣</td>
+<td><code>@latest</code> 已更新。改執行 <code>npm create vuetify@3.2.1 -- --no-typescript</code></td>
+</tr>
+<tr>
+<td>沒有看到 <code>Converted to JavaScript</code></td>
+<td>漏了 <code>--no-typescript</code>。刪掉剛產生的資料夾，換空的位置重做</td>
+</tr>
+<tr>
+<td>終端機找不到 <code>code</code></td>
+<td>裝好 VS Code 的 shell command，新開一個終端機再試。或用檔案總管直接開那個資料夾</td>
+</tr>
+<tr>
+<td><code>npm run dev</code> 失敗</td>
+<td>確認目前在有 <code>package.json</code> 的那一層，而且步驟 1 有選安裝依賴</td>
+</tr>
+<tr>
+<td><code>prettier --check</code> 指出首頁格式不同</td>
+<td>步驟 5 換完 <code>src/pages/index.vue</code> 再執行 <code>--write</code></td>
+</tr>
+<tr>
+<td>分頁標題沒換成青禾配件</td>
+<td>標題在根目錄 <code>index.html</code> 的 <code>&lt;title&gt;</code>。卡片文字在 <code>src/pages/index.vue</code>，兩邊不是同一個檔</td>
+</tr>
+<tr>
+<td>工具列沒有出現在每一頁的上方</td>
+<td><code>v-app-bar</code> 要寫在 <code>src/App.vue</code>，而且要在 <code>v-main</code> 前面。頁面內容仍從 <code>router-view</code> 出來</td>
+</tr>
+</tbody></table>
+<h2 id="完成"><a href="#完成" class="headerlink" title="完成"></a>完成</h2><p>開發伺服器開著，重新整理後逐項看：</p>
+<ol>
+<li>專案資料夾是 <code>shopee-inventory-dashboard</code>，和教材 Repository 不是同一個 VS Code 視窗。</li>
+<li><code>package.json</code> 的 <code>scripts</code> 有 <code>dev</code>、<code>lint</code>、<code>build</code>。<code>.gitignore</code> 已有 <code>node_modules</code>、<code>dist</code>，末尾有環境檔那一段。</li>
+<li>分頁標題是「青禾配件｜賣場庫存」。上方工具列是同一句。首頁卡片標題是「歡迎使用庫存工具」，內文是「在這裡查看商品與庫存狀況。」</li>
+<li>順序對過：<code>index.html</code> → <code>src/main.js</code> → <code>src/App.vue</code> → <code>src/pages/index.vue</code>。改卡片文字時，打開的是最後那個檔。</li>
+</ol>
+<p>同一個專案留著。下一份是 <a href="/course/restfulapivue-lab/015-6153648518">實驗 15：檔案式路由與商品詳情</a>。</p>
+
   </div>
   <!-- 原文链接/阅读更多：仅当page.link存在时显示 -->
   
@@ -4148,22 +4386,6 @@ document.addEventListener('DOMContentLoaded', function () {
     
     
       
-
-
-<section class="widget recent desktop mobile shadow floatable blur pjax">
-  
-  <header>
-    
-      <i class="fa-solid fa-clock fa-fw" aria-hidden="true"></i><span class='name'>最近更新</span>
-    
-  </header>
-
-
-  <div class='content'>
-    <widget class="widget-wrapper recent post-list"><div class="widget-body fs14"><a class="item title" href="/posts/620545332/"><span class="title">【n8n系列|初稿】 14. 用 Webhook 接收官方帳號的訊息</span></a><a class="item title" href="/posts/2311946514/"><span class="title">【n8n系列|初稿】 13. 用社群節點送出第一則推播</span></a><a class="item title" href="/posts/1995052563/"><span class="title">【n8n系列|初稿】 12. 申請 LINE 官方帳號憑證並安裝社群節點</span></a><a class="item title" href="/posts/1382114482/"><span class="title">【n8n系列|初稿】 02. 使用 Google Agent Stdio 取得 LLM Keys</span></a><a class="item title" href="/posts/3226007112/"><span class="title">【n8n系列|初稿】 11. 透過 n8n 進行爬蟲</span></a><a class="item title" href="/posts/2508400473/"><span class="title">【n8n系列|初稿】 10. 整合 Apify 第三方爬蟲服務到 n8n</span></a><a class="item title" href="/posts/3665272490/"><span class="title">【n8n系列｜初稿】 01. 搭建自己的n8n服務 (Supabase + Cloud Run)</span></a><a class="item title" href="/posts/1331333060/"><span class="title">【n8n系列|初稿】 03. 第一支 n8n workflow： 聊天機器人</span></a><a class="item title" href="/posts/2029855681/"><span class="title">【n8n系列|初稿】 04. 建立 Google Service 的應用程式憑證：讓 n8n 可以使用 Google 的應用程式</span></a><a class="item title" href="/posts/1447707314/"><span class="title">【n8n系列|初稿】 07. 申請內網穿透工具 ngrok</span></a></div></widget>
-  </div>
-</section>
-
     
   
 
@@ -4175,10 +4397,147 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-  <div class="">
-    <!-- pjax占位 toc-->
-  </div>
+  <section class="widget toc-wrapper toc desktop mobile shadow floatable blur" id="toc-div" >
+    
+  <header>
+    
+      <i class="fa-solid fa-list fa-fw" aria-hidden="true"></i><span class='name'>文章目錄</span>
+    
+  </header>
 
+
+    <div class='content'>
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AD%B8%E7%BF%92%E7%9B%AE%E6%A8%99"><span class="toc-text">學習目標</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%96%8B%E5%A7%8B%E4%B9%8B%E5%89%8D"><span class="toc-text">開始之前</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-1%EF%BC%9A%E7%94%A8-Vuetify-CLI-%E5%BB%BA%E7%AB%8B%E5%B0%88%E6%A1%88"><span class="toc-text">步驟 1：用 Vuetify CLI 建立專案</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-2%EF%BC%9A%E7%A2%BA%E8%AA%8D%E5%A5%97%E4%BB%B6%E6%8C%87%E4%BB%A4%EF%BC%8C%E4%B8%A6%E8%A8%AD%E5%AE%9A-Git%E3%80%81ESLint-%E8%88%87-Prettier"><span class="toc-text">步驟 2：確認套件指令，並設定 Git、ESLint 與 Prettier</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A3%9C%E4%B8%8A%E7%92%B0%E5%A2%83%E6%AA%94%E7%9A%84-Git-%E5%BF%BD%E7%95%A5"><span class="toc-text">補上環境檔的 Git 忽略</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%9D%E4%B8%A6%E8%A8%AD%E5%AE%9A-ESLint-%E8%88%87-Prettier"><span class="toc-text">安裝並設定 ESLint 與 Prettier</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-3%EF%BC%9A%E4%BF%AE%E6%94%B9%E7%B6%B2%E9%A0%81%E8%AA%9E%E8%A8%80%E5%92%8C%E6%A8%99%E9%A1%8C"><span class="toc-text">步驟 3：修改網頁語言和標題</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-4%EF%BC%9A%E5%8A%A0%E5%85%A5%E8%B3%A3%E5%A0%B4%E5%B7%A5%E5%85%B7%E5%88%97"><span class="toc-text">步驟 4：加入賣場工具列</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-5%EF%BC%9A%E6%8A%8A%E5%B1%95%E7%A4%BA%E9%A6%96%E9%A0%81%E6%94%B9%E6%88%90%E5%BA%AB%E5%AD%98%E5%B7%A5%E5%85%B7%E9%A6%96%E9%A0%81"><span class="toc-text">步驟 5：把展示首頁改成庫存工具首頁</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B8%B8%E8%A6%8B%E7%8B%80%E6%B3%81"><span class="toc-text">常見狀況</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%8C%E6%88%90"><span class="toc-text">完成</span></a></li></ol>
+    </div>
+  </section>
+
+
+  
+  
+
+<section class="widget  list desktop mobile shadow floatable blur">
+  
+  <header>
+    
+      <a href='/course/restfulapivue-lab/'><i class="fa-solid fa-flask fa-fw" aria-hidden="true"></i><span class='name'>實驗教案</span></a>
+    
+  </header>
+
+
+  <div class='content'>
+    <ul class="list entry navigation">
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/014-2888973133" href="/course/restfulapivue-lab/014-2888973133"
+          
+          
+          active-action="action-courserestfulapivue-lab014-2888973133"
+          >
+          <div class='name'>
+            
+            Lab 14: Vuetify 01｜庫存管理系統
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/015-6153648518" href="/course/restfulapivue-lab/015-6153648518"
+          
+          
+          active-action="action-courserestfulapivue-lab015-6153648518"
+          >
+          <div class='name'>
+            
+            Lab 15: Vuetify 02｜檔案式路由與商品詳情
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/016-5801240252" href="/course/restfulapivue-lab/016-5801240252"
+          
+          
+          active-action="action-courserestfulapivue-lab016-5801240252"
+          >
+          <div class='name'>
+            
+            Lab 16: Vuetify 03｜響應式庫存介面
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/017-7716088808" href="/course/restfulapivue-lab/017-7716088808"
+          
+          
+          active-action="action-courserestfulapivue-lab017-7716088808"
+          >
+          <div class='name'>
+            
+            Lab 17: Vuetify 04｜Swagger UI 操作 Supabase Data API
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/018-2855336226" href="/course/restfulapivue-lab/018-2855336226"
+          
+          
+          active-action="action-courserestfulapivue-lab018-2855336226"
+          >
+          <div class='name'>
+            
+            Lab 18: Vuetify 05｜用 Axios 查詢 Supabase 商品
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/019-4957610935" href="/course/restfulapivue-lab/019-4957610935"
+          
+          
+          active-action="action-courserestfulapivue-lab019-4957610935"
+          >
+          <div class='name'>
+            
+            Lab 19: Vuetify 06｜用 Pinia 共享商品、分類與庫存狀態
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/020-4741049386" href="/course/restfulapivue-lab/020-4741049386"
+          
+          
+          active-action="action-courserestfulapivue-lab020-4741049386"
+          >
+          <div class='name'>
+            
+            Lab 20: Vuetify 07｜商品表單與持久化 CRUD
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/021-3729699233" href="/course/restfulapivue-lab/021-3729699233"
+          
+          
+          active-action="action-courserestfulapivue-lab021-3729699233"
+          >
+          <div class='name'>
+            
+            Lab 21: Vuetify 08｜重構 Axios 與 API Service
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/023-1926543607" href="/course/restfulapivue-lab/023-1926543607"
+          
+          
+          active-action="action-courserestfulapivue-lab023-1926543607"
+          >
+          <div class='name'>
+            
+            Lab 23: Vuetify 09｜用 Web History 部署到 GitHub Pages
+          </div>
+          
+        </a></li>
+      
+    </ul>
+  </div>
+</section>
 
   
 
@@ -4196,6 +4555,8 @@ document.addEventListener('DOMContentLoaded', function () {
 <div class="widget pjax"><!-- pjax占位 webinfo--></div>
 
 <div class="widget pjax"><!-- pjax占位 lastupdate--></div>
+
+<div class="widget pjax"><!-- pjax占位 recent--></div>
 
 <div class="widget pjax"><!-- pjax占位 tree--></div>
 
