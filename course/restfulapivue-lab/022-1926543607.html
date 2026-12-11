@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <!-- SEO相关 -->
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <link rel="canonical" href="https://keoinn.github.io/course/restfulapivue-lab/025-6819557166"/>
+  <link rel="canonical" href="https://keoinn.github.io/course/restfulapivue-lab/022-1926543607"/>
   <!-- 渲染优化 -->
     <meta http-equiv='x-dns-prefetch-control' content='on' />
       <link rel='dns-prefetch' href='https://unpkg.com'>
@@ -32,19 +32,19 @@
 
   <!-- feed -->
   <!-- 页面元数据 -->
-  <title>Wayne&#39;s 教室日誌</title>
+  <title>實驗 22：Vuetify 09｜用 Web History 部署到 GitHub Pages - Wayne&#39;s 教室日誌</title>
   <meta name="keywords" content="null">
   <meta desc name="description" content="Recording the daily code snippets produced from work and research. - Wayne Chang - Wayne&#39;s 教室日誌">
   
 <meta property="og:type" content="website">
-<meta property="og:title" content="Wayne&#39;s 教室日誌">
-<meta property="og:url" content="https://keoinn.github.io/course/restfulapivue-lab/025-6819557166.html">
+<meta property="og:title" content="實驗 22：Vuetify 09｜用 Web History 部署到 GitHub Pages">
+<meta property="og:url" content="https://keoinn.github.io/course/restfulapivue-lab/022-1926543607.html">
 <meta property="og:site_name" content="Wayne&#39;s 教室日誌">
-<meta property="og:description" content="Recording the daily code snippets produced from work and research.">
+<meta property="og:description" content="沿用實驗 21 的 shopee-inventory-dashboard。npm run build 產出的 dist&#x2F; 發到 GitHub Pages。商品查詢和寫入仍由瀏覽器直接打 Supabase Cloud。開始前商品要查得到，並準備 GitHub 帳號，以及一組有寫入權限的 Supabase Cloud 練習帳號。課堂約 45 分鐘。 目錄  學習目標 開始之前 步驟 1：理解靜態部署並">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png">
-<meta property="article:published_time" content="2026-12-11T16:54:30.386Z">
-<meta property="article:modified_time" content="2026-12-11T16:54:22.691Z">
+<meta property="article:published_time" content="2026-12-11T18:40:00.000Z">
+<meta property="article:modified_time" content="2026-12-11T19:12:33.613Z">
 <meta property="article:author" content="Wayne Chang">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png">
@@ -3266,7 +3266,7 @@ document.addEventListener('DOMContentLoaded', function () {
     root: "/",
     debug: "env",
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/image/2659360.svg","topic":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/10433048.png","project":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/2779789.png","banner":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/banner/books.jpg","loading":"https://api.iconify.design/eos-icons:three-dots-loading.svg?color=%231cd0fd","image_onerror":"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2rem' height='2rem' viewBox='0 0 24 24'%3E%3C!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --%3E%3Cpath fill='%23F44336' d='M22 12.698c-.002 1.47-.013 2.718-.096 3.743c-.097 1.19-.296 2.184-.74 3.009a4.2 4.2 0 0 1-.73.983c-.833.833-1.893 1.21-3.237 1.39C15.884 22 14.2 22 12.053 22h-.106c-2.148 0-3.83 0-5.144-.177c-1.343-.18-2.404-.557-3.236-1.39c-.738-.738-1.12-1.656-1.322-2.795c-.2-1.12-.236-2.512-.243-4.241Q1.999 12.737 2 12v-.054c0-2.148 0-3.83.177-5.144c.18-1.343.557-2.404 1.39-3.236s1.893-1.21 3.236-1.39c1.168-.157 2.67-.175 4.499-.177a.697.697 0 1 1 0 1.396c-1.855.002-3.234.018-4.313.163c-1.189.16-1.906.464-2.436.994S3.72 5.8 3.56 6.99C3.397 8.2 3.395 9.788 3.395 12v.784l.932-.814a2.14 2.14 0 0 1 2.922.097l3.99 3.99a1.86 1.86 0 0 0 2.385.207l.278-.195a2.79 2.79 0 0 1 3.471.209l2.633 2.37c.265-.557.423-1.288.507-2.32c.079-.972.09-2.152.091-3.63a.698.698 0 0 1 1.396 0' opacity='.5'/%3E%3Cpath fill='%23F44336' fill-rule='evenodd' d='M17.5 11c-2.121 0-3.182 0-3.841-.659S13 8.621 13 6.5s0-3.182.659-3.841S15.379 2 17.5 2s3.182 0 3.841.659S22 4.379 22 6.5s0 3.182-.659 3.841S19.621 11 17.5 11m-1.47-7.03a.75.75 0 1 0-1.06 1.06l1.47 1.47l-1.47 1.47a.75.75 0 0 0 1.06 1.06l1.47-1.47l1.47 1.47a.75.75 0 1 0 1.06-1.06L18.56 6.5l1.47-1.47a.75.75 0 0 0-1.06-1.06L17.5 5.44z' clip-rule='evenodd'/%3E%3C/svg%3E"},
-    lastupdate: new Date(1797015814184),
+    lastupdate: new Date(1797016851000),
     scroll_behavior: "smooth",
     cdn: {
       jquery: "https://unpkg.com/jquery@3.7.1/dist/jquery.min.js",
@@ -3336,7 +3336,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 
-    <script type="application/ld+json">[{"@context":"http://schema.org","@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},{"@context":"http://schema.org","@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","sameAs":["https://github.com/volantis-x"],"description":"Recording the daily code snippets produced from work and research."},{"@context":"http://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://keoinn.github.io/","name":"Wayne's 教室日誌"}}]},{"@context":"http://schema.org","@type":"WebSite","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","keywords":null,"description":"Recording the daily code snippets produced from work and research.","author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","description":"Recording the daily code snippets produced from work and research."},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"potentialAction":{"@type":"SearchAction","name":"Site Search","target":{"@type":"EntryPoint","urlTemplate":"https://keoinn.github.io?s={search_term_string}"},"query-input":"required name=search_term_string"}},{"@context":"http://schema.org","@type":"BlogPosting","description":"Recording the daily code snippets produced from work and research.","inLanguage":"zh-TW","mainEntityOfPage":{"@type":"WebPage","@id":"https://keoinn.github.io/course/restfulapivue-lab/025-6819557166.html"},"author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/"},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"url":"https://keoinn.github.io/course/restfulapivue-lab/025-6819557166.html","wordCount":0,"datePublished":"2026-12-11T16:54:30.386Z","dateModified":"2026-12-11T16:54:22.691Z","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}}]</script>
+    <script type="application/ld+json">[{"@context":"http://schema.org","@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},{"@context":"http://schema.org","@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","sameAs":["https://github.com/volantis-x"],"description":"Recording the daily code snippets produced from work and research."},{"@context":"http://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://keoinn.github.io/","name":"Wayne's 教室日誌"}}]},{"@context":"http://schema.org","@type":"WebSite","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","keywords":null,"description":"Recording the daily code snippets produced from work and research.","author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","description":"Recording the daily code snippets produced from work and research."},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"potentialAction":{"@type":"SearchAction","name":"Site Search","target":{"@type":"EntryPoint","urlTemplate":"https://keoinn.github.io?s={search_term_string}"},"query-input":"required name=search_term_string"}},{"@context":"http://schema.org","@type":"BlogPosting","headline":"實驗 22：Vuetify 09｜用 Web History 部署到 GitHub Pages","description":"Recording the daily code snippets produced from work and research.","inLanguage":"zh-TW","mainEntityOfPage":{"@type":"WebPage","@id":"https://keoinn.github.io/course/restfulapivue-lab/022-1926543607.html"},"author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/"},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"url":"https://keoinn.github.io/course/restfulapivue-lab/022-1926543607.html","wordCount":0,"datePublished":"2026-12-11T18:40:00.000Z","dateModified":"2026-12-11T19:12:33.613Z","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}}]</script>
   <!-- import head_end begin -->
   <!-- import head_end end -->
   <!-- Custom Files headEnd begin-->
@@ -4008,13 +4008,13 @@ document.addEventListener('DOMContentLoaded', function () {
 <div id="l_main" class=''>
   <article itemscope itemtype="http://schema.org/Article" class="article post white-box reveal md shadow floatable blur article-type-page" id="page" itemscope itemprop="blogPost">
   <!-- 结构化数据：统一解码永久链接 -->
-  <link itemprop="mainEntityOfPage" href="https://keoinn.github.io/course/restfulapivue-lab/025-6819557166.html">
+  <link itemprop="mainEntityOfPage" href="https://keoinn.github.io/course/restfulapivue-lab/022-1926543607.html">
   <!-- 结构化数据：发布者信息（隐藏） -->
   <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
     <meta itemprop="name" content="Wayne&#39;s 教室日誌">
   </span>
   <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-    <meta itemprop="name" content="Wayne&#39;s 教室日誌">
+    <meta itemprop="name" content="實驗 22：Vuetify 09｜用 Web History 部署到 GitHub Pages">
     <meta itemprop="description" content="Recording the daily code snippets produced from work and research.">
   </span>
   <!-- 文章顶部元信息：标题、作者、日期等（复用子模板） -->
@@ -4026,10 +4026,61 @@ document.addEventListener('DOMContentLoaded', function () {
     
     
     
-      <h1 class="hidden" itemprop="name headline">
-        2026年12月12日
+      <h1 class="title allow-select" itemprop="name headline">
+        實驗 22：Vuetify 09｜用 Web History 部署到 GitHub Pages
       </h1>
     
+    
+    <div class='new-meta-box'>
+      
+        
+          
+<div class='new-meta-item author' itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <a itemprop="url" class='author' href="https://keoinn.github.io/" rel="nofollow" alt="author">
+    <img itemprop="image" src="https://gcore.jsdelivr.net/gh/keoinn/personalcdn/images/assets/avatars/cb_avatar.webp" class="lazyload" data-srcset="https://gcore.jsdelivr.net/gh/keoinn/personalcdn/images/assets/avatars/cb_avatar.webp" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="author">
+    <p itemprop="name">Wayne Chang</p>
+  </a>
+</div>
+
+        
+      
+        
+          
+
+
+        
+      
+        
+          <div class="new-meta-item date" itemprop="dateCreated datePublished" datetime="2026-12-12T02:40:00+08:00">
+  <a class='notlink'>
+    <i class="fa-solid fa-calendar-alt fa-fw" aria-hidden="true"></i>
+    <p>發表於：2026年12月12日</p>
+  </a>
+</div>
+
+        
+      
+        
+          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-12-12T03:12:33+08:00">
+  <a class='notlink'>
+    <i class="fa-solid fa-edit fa-fw" aria-hidden="true"></i>
+    <p>更新於：2026年12月12日</p>
+  </a>
+</div>
+
+        
+      
+        
+          
+
+
+
+        
+      
+      <!-- Custom Files topMeta begin-->
+      
+      <!-- Custom Files topMeta end-->
+    </div>
     
   </div>
 
@@ -4038,7 +4089,158 @@ document.addEventListener('DOMContentLoaded', function () {
   <div id="layoutHelper-page-plugins"></div>
   <!-- 文章核心内容区 -->
   <div id="post-body" itemprop="articleBody">
-    
+    <p>沿用實驗 21 的 <code>shopee-inventory-dashboard</code>。<code>npm run build</code> 產出的 <code>dist/</code> 發到 GitHub Pages。商品查詢和寫入仍由瀏覽器直接打 Supabase Cloud。開始前商品要查得到，並準備 GitHub 帳號，以及一組有寫入權限的 Supabase Cloud 練習帳號。課堂約 45 分鐘。</p>
+<p><strong>目錄</strong></p>
+<ul>
+<li><a href="#%E5%AD%B8%E7%BF%92%E7%9B%AE%E6%A8%99">學習目標</a></li>
+<li><a href="#%E9%96%8B%E5%A7%8B%E4%B9%8B%E5%89%8D">開始之前</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-1%EF%BC%9A%E7%90%86%E8%A7%A3%E9%9D%9C%E6%85%8B%E9%83%A8%E7%BD%B2%E4%B8%A6%E8%A8%AD%E5%AE%9A-Vite-base">步驟 1：理解靜態部署並設定 Vite base</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-2%EF%BC%9A%E8%AE%93%E7%9B%B4%E6%8E%A5%E9%96%8B%E5%95%9F%E8%88%87%E9%87%8D%E6%95%B4%E8%A9%B3%E6%83%85%E5%9B%9E%E5%88%B0-Vue">步驟 2：讓直接開啟與重整詳情回到 Vue</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-3%EF%BC%9A%E5%9C%A8-GitHub-%E6%BA%96%E5%82%99-Repo-%E8%88%87-CI-%E8%A8%AD%E5%AE%9A">步驟 3：在 GitHub 準備 Repo 與 CI 設定</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-4%EF%BC%9A%E6%8F%90%E4%BA%A4%E4%B8%A6%E7%99%BC%E5%B8%83">步驟 4：提交並發布</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-5%EF%BC%9A%E5%BE%9E%E5%85%AC%E9%96%8B%E7%B6%B2%E5%9D%80%E9%A9%97%E6%94%B6%E9%87%8D%E6%95%B4%E8%88%87%E5%BA%AB%E5%AD%98-CRUD">步驟 5：從公開網址驗收重整與庫存 CRUD</a></li>
+<li><a href="#%E5%B8%B8%E8%A6%8B%E7%8B%80%E6%B3%81">常見狀況</a></li>
+<li><a href="#%E5%AE%8C%E6%88%90">完成</a></li>
+<li><a href="#%E8%AA%B2%E5%BE%8C%E6%8C%91%E6%88%B0">課後挑戰</a></li>
+</ul>
+<h2 id="學習目標"><a href="#學習目標" class="headerlink" title="學習目標"></a>學習目標</h2><ol>
+<li>Project Pages 的網址若是 <code>https://你的帳號.github.io/shopee-inventory-dashboard/</code>，Vite 的 base 就是 <code>/shopee-inventory-dashboard/</code>。帳號根站或自訂網域的根路徑用 <code>/</code>。</li>
+<li>直接貼詳情網址或按重新整理時，<code>404.html</code> 先把原路徑存進 <code>sessionStorage</code>，入口在 Vue 啟動前用 <code>history.replaceState()</code> 放回去。Query 和 fragment 一起留著。</li>
+<li>GitHub Actions 安裝依賴、lint、build，再把 <code>dist/</code> 發布到 Pages。Data API URL 和 publishable key 放在 Repository variables。build 會分欄位列出缺漏或格式錯誤。</li>
+<li><code>.env</code>、<code>.env.local</code>、<code>node_modules/</code>、<code>dist/</code> 不進 Repo。練習帳密和 Secret key 留在本機。access token 仍在頁面上貼。</li>
+<li>公開網址上能查詢、新增（售價 199、庫存 12）、改成 18、重整後仍是 18，並刪掉自己的測試商品。</li>
+</ol>
+<h2 id="開始之前"><a href="#開始之前" class="headerlink" title="開始之前"></a>開始之前</h2><p>用 VS Code 打開實驗 21 的專案，在同一個根目錄操作。</p>
+<p>貼上練習帳號的 token，商品列表要查得到。<code>.env</code> 仍是 Cloud 的 HTTPS：<code>VITE_SUPABASE_DATA_API_URL</code> 為 <code>https://你的專案代號.supabase.co/rest/v1</code>，<code>VITE_SUPABASE_PUBLISHABLE_KEY</code> 以 <code>sb_publishable_</code> 開頭。</p>
+<p>GitHub 帳號要能建立 Repository。Supabase 練習帳號要能寫入商品。</p>
+<h2 id="步驟-1：理解靜態部署並設定-Vite-base"><a href="#步驟-1：理解靜態部署並設定-Vite-base" class="headerlink" title="步驟 1：理解靜態部署並設定 Vite base"></a>步驟 1：理解靜態部署並設定 Vite base</h2><p><code>npm run build</code> 把 Vue、Vuetify 這些前端檔案建到 <code>dist/</code>。Pages 發布這個資料夾。商品的查詢和寫入仍由瀏覽器直接呼叫 Supabase Cloud。</p>
+<p>Project Pages 的網址若為 <code>https://你的帳號.github.io/shopee-inventory-dashboard/</code>，Vite 的 base 就是 <code>/shopee-inventory-dashboard/</code>。帳號根站，或獨立自訂網域的根路徑，使用 <code>/</code>。<a target="_blank" rel="noopener" href="https://vite.dev/guide/static-deploy.html#github-pages">Vite 靜態部署</a></p>
+<p>打開 <code>vite.config.mjs</code>。檔案頂端從 <code>node:url</code> 引入的 <code>fileURLToPath</code> 和 <code>URL</code> 留著。在 <code>defineConfig({ ... })</code> 最外層加入下面兩個欄位。plugins、alias、server 留著。已經有 <code>base</code> 或 <code>build</code> 就更新同名設定，不要各留兩份。這份沿用實驗 21 的 Vite 8，兩份 HTML 都列為建置入口。</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">base</span>: process.<span class="property">env</span>.<span class="property">PAGES_BASE_PATH</span> || <span class="string">&#x27;/&#x27;</span>,</span><br><span class="line"><span class="attr">build</span>: &#123;</span><br><span class="line">    <span class="attr">rolldownOptions</span>: &#123;</span><br><span class="line">        <span class="attr">input</span>: &#123;</span><br><span class="line">            <span class="attr">main</span>: <span class="title function_">fileURLToPath</span>(<span class="keyword">new</span> <span class="title function_">URL</span>(<span class="string">&#x27;index.html&#x27;</span>, <span class="keyword">import</span>.<span class="property">meta</span>.<span class="property">url</span>)),</span><br><span class="line">            <span class="attr">fallback</span>: <span class="title function_">fileURLToPath</span>(<span class="keyword">new</span> <span class="title function_">URL</span>(<span class="string">&#x27;404.html&#x27;</span>, <span class="keyword">import</span>.<span class="property">meta</span>.<span class="property">url</span>)),</span><br><span class="line">        &#125;,</span><br><span class="line">    &#125;,</span><br><span class="line">&#125;,</span><br></pre></td></tr></table></figure>
+
+<p>打開 <code>src/router/index.js</code>，確認已使用 <code>createWebHistory(import.meta.env.BASE_URL)</code>。Router 會用同一個 base。詳情網址會是 <code>/shopee-inventory-dashboard/products/101</code>。</p>
+<h2 id="步驟-2：讓直接開啟與重整詳情回到-Vue"><a href="#步驟-2：讓直接開啟與重整詳情回到-Vue" class="headerlink" title="步驟 2：讓直接開啟與重整詳情回到 Vue"></a>步驟 2：讓直接開啟與重整詳情回到 Vue</h2><p>從站內點入詳情時，由 Vue Router 處理。直接貼網址或重新整理時，Pages 會先讀取那個路徑對應的檔案。自訂 <code>404.html</code> 先把原路徑存起來，再載入站台入口。入口在 Vue 啟動前透過 <code>history.replaceState()</code> 恢復路徑。Network 裡第一份文件可能回 404，接著入口回 200。Query 和 fragment 會一起還原。<a target="_blank" rel="noopener" href="https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site">GitHub Pages 自訂 404</a></p>
+<p>在作品根目錄、與 <code>index.html</code> 同一層，新增完整的 <code>404.html</code>。Vite 會把兩份 HTML 裡的 <code>%BASE_URL%</code> 換成同一個部署路徑。</p>
+<figure class="highlight html"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">&lt;!doctype <span class="keyword">html</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;<span class="name">html</span> <span class="attr">lang</span>=<span class="string">&quot;zh-Hant&quot;</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;<span class="name">head</span>&gt;</span></span><br><span class="line">        <span class="tag">&lt;<span class="name">meta</span> <span class="attr">charset</span>=<span class="string">&quot;UTF-8&quot;</span> /&gt;</span></span><br><span class="line">        <span class="tag">&lt;<span class="name">meta</span> <span class="attr">name</span>=<span class="string">&quot;viewport&quot;</span> <span class="attr">content</span>=<span class="string">&quot;width=device-width, initial-scale=1&quot;</span> /&gt;</span></span><br><span class="line">        <span class="tag">&lt;<span class="name">title</span>&gt;</span>載入庫存管理系統<span class="tag">&lt;/<span class="name">title</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;/<span class="name">head</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;<span class="name">body</span>&gt;</span></span><br><span class="line">        <span class="tag">&lt;<span class="name">p</span>&gt;</span>正在載入，或<span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;%BASE_URL%&quot;</span>&gt;</span>返回站台首頁<span class="tag">&lt;/<span class="name">a</span>&gt;</span>。<span class="tag">&lt;/<span class="name">p</span>&gt;</span></span><br><span class="line">        <span class="tag">&lt;<span class="name">script</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">            (<span class="function">() =&gt;</span> &#123;</span></span><br><span class="line"><span class="language-javascript">                <span class="keyword">const</span> base = <span class="string">&#x27;%BASE_URL%&#x27;</span></span></span><br><span class="line"><span class="language-javascript">                <span class="keyword">const</span> &#123; pathname, search, hash &#125; = <span class="variable language_">window</span>.<span class="property">location</span></span></span><br><span class="line"><span class="language-javascript">                <span class="keyword">if</span> (pathname === base || !pathname.<span class="title function_">startsWith</span>(base)) <span class="keyword">return</span></span></span><br><span class="line"><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">                <span class="keyword">try</span> &#123;</span></span><br><span class="line"><span class="language-javascript">                    <span class="variable language_">sessionStorage</span>.<span class="title function_">setItem</span>(<span class="string">`shopee-inventory:redirect:<span class="subst">$&#123;base&#125;</span>`</span>, pathname + search + hash)</span></span><br><span class="line"><span class="language-javascript">                &#125; <span class="keyword">catch</span> &#123;</span></span><br><span class="line"><span class="language-javascript">                    <span class="keyword">return</span></span></span><br><span class="line"><span class="language-javascript">                &#125;</span></span><br><span class="line"><span class="language-javascript">                <span class="variable language_">window</span>.<span class="property">location</span>.<span class="title function_">replace</span>(base)</span></span><br><span class="line"><span class="language-javascript">            &#125;)()</span></span><br><span class="line"><span class="language-javascript">        </span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;/<span class="name">body</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;/<span class="name">html</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<p>在 <code>index.html</code> 的 <code>&lt;script type=&quot;module&quot; src=&quot;/src/main.js&quot;&gt;&lt;/script&gt;</code> 前面加入下面這段。先前若已有還原程式，用這段替換。<code>#app</code> 和 <code>main.js</code> 入口留著。</p>
+<figure class="highlight html"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    (<span class="function">() =&gt;</span> &#123;</span></span><br><span class="line"><span class="language-javascript">        <span class="keyword">const</span> base = <span class="string">&#x27;%BASE_URL%&#x27;</span></span></span><br><span class="line"><span class="language-javascript">        <span class="keyword">const</span> key = <span class="string">`shopee-inventory:redirect:<span class="subst">$&#123;base&#125;</span>`</span></span></span><br><span class="line"><span class="language-javascript">        <span class="keyword">let</span> path</span></span><br><span class="line"><span class="language-javascript">        <span class="keyword">try</span> &#123;</span></span><br><span class="line"><span class="language-javascript">            path = <span class="variable language_">sessionStorage</span>.<span class="title function_">getItem</span>(key)</span></span><br><span class="line"><span class="language-javascript">            <span class="variable language_">sessionStorage</span>.<span class="title function_">removeItem</span>(key)</span></span><br><span class="line"><span class="language-javascript">        &#125; <span class="keyword">catch</span> &#123;</span></span><br><span class="line"><span class="language-javascript">            <span class="keyword">return</span></span></span><br><span class="line"><span class="language-javascript">        &#125;</span></span><br><span class="line"><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">        <span class="keyword">if</span> (!path?.<span class="title function_">startsWith</span>(<span class="string">&#x27;/&#x27;</span>) || path.<span class="title function_">startsWith</span>(<span class="string">&#x27;//&#x27;</span>)) <span class="keyword">return</span></span></span><br><span class="line"><span class="language-javascript">        <span class="keyword">const</span> target = <span class="keyword">new</span> <span class="title function_">URL</span>(path, <span class="variable language_">window</span>.<span class="property">location</span>.<span class="property">origin</span>)</span></span><br><span class="line"><span class="language-javascript">        <span class="keyword">if</span> (target.<span class="property">origin</span> === <span class="variable language_">window</span>.<span class="property">location</span>.<span class="property">origin</span> &amp;&amp; target.<span class="property">pathname</span>.<span class="title function_">startsWith</span>(base)) &#123;</span></span><br><span class="line"><span class="language-javascript">            <span class="variable language_">window</span>.<span class="property">history</span>.<span class="title function_">replaceState</span>(<span class="literal">null</span>, <span class="string">&#x27;&#x27;</span>, target.<span class="property">pathname</span> + target.<span class="property">search</span> + target.<span class="property">hash</span>)</span></span><br><span class="line"><span class="language-javascript">        &#125;</span></span><br><span class="line"><span class="language-javascript">    &#125;)()</span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<p>存檔後先確認本機 <code>.env</code> 仍是實驗 21 的 Cloud HTTPS Data API URL 和 publishable key。Repo 名稱若不是 <code>shopee-inventory-dashboard</code>，把下面的路徑換成那個名稱。</p>
+<p><code>npm ci</code> 會依 lockfile 重裝依賴。開發伺服器若還開著，先在那個終端按 <strong>Ctrl+C</strong>，再從作品根目錄執行。</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">node -v</span><br><span class="line">npm ci</span><br><span class="line">npm run lint -- src/plugins/index.js --fix</span><br><span class="line">npm run lint -- src --ignore-pattern <span class="string">&#x27;**/*.d.ts&#x27;</span></span><br><span class="line">PAGES_BASE_PATH=/shopee-inventory-dashboard/ npm run build</span><br><span class="line"><span class="built_in">ls</span> dist/index.html dist/404.html</span><br><span class="line">PAGES_BASE_PATH=/shopee-inventory-dashboard/ npm run preview</span><br></pre></td></tr></table></figure>
+
+<p>第一個 lint 會寫回 Vuetify 腳手架的 plugin 入口，例如整理 import 順序。第二個檢查 <code>src/</code>，略過路由工具產生的 TypeScript 宣告。<code>build</code> 產生要發布的檔案。<code>preview</code> 用來在本機看建置結果。用終端機顯示的主機和 port，後面加上 <code>/shopee-inventory-dashboard/</code> 打開。Vite Preview 有自己的 SPA fallback。404 回退要到 Pages 上驗收。</p>
+<h2 id="步驟-3：在-GitHub-準備-Repo-與-CI-設定"><a href="#步驟-3：在-GitHub-準備-Repo-與-CI-設定" class="headerlink" title="步驟 3：在 GitHub 準備 Repo 與 CI 設定"></a>步驟 3：在 GitHub 準備 Repo 與 CI 設定</h2><p>Workflow 先安裝依賴、lint、build，再上傳 <code>dist/</code> 成為 Pages artifact。部署那一階取得 artifact 後發布。只有部署需要 <code>pages: write</code> 和 <code>id-token: write</code>。<a target="_blank" rel="noopener" href="https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages">GitHub Pages 自訂 workflow</a></p>
+<ol>
+<li>建立空白 GitHub Repository。建立時不要勾 README、.gitignore、license。第一次 push 可以直接上去。到 <strong>Settings → Pages → Build and deployment → Source</strong>，選 <strong>GitHub Actions</strong>。</li>
+<li>到 <strong>Settings → Secrets and variables → Actions → Variables → Repository variables</strong>，新增 <code>VITE_SUPABASE_DATA_API_URL</code>（Cloud Project URL 加 <code>/rest/v1</code>）和 <code>VITE_SUPABASE_PUBLISHABLE_KEY</code>（<code>sb_publishable_</code> 開頭）。這兩個公開值會被建置進前端。使用者的 access token 仍在頁面手動貼上。本機練習帳密和 Secret key 留在本機。</li>
+<li>建立根目錄下的 <code>.github/workflows/deploy.yml</code>，貼上完整內容。Pages action 讀取站台 base，依它的輸出建置同一份 <code>index.html</code> 和 <code>404.html</code>。Node 版本是 <code>22.23.3</code>。</li>
+</ol>
+<p>建置若卡在變數檢查，到自己的 Repo 設定頁核對這兩個 <strong>Repository variables</strong> 的名稱和值。這份 workflow 的 build job 從 <code>vars.*</code> 讀取 Repository variables。本機 <code>.env</code>、<strong>Secrets</strong> 和 <strong>Environment variables</strong> 的值不會自動進入這個步驟。<a target="_blank" rel="noopener" href="https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-variables">GitHub Actions 變數</a></p>
+<ul>
+<li>URL 填 <code>https://專案代號.supabase.co/rest/v1</code>，尾端要有 <code>/rest/v1</code>。</li>
+<li>金鑰從同一個 Supabase 專案複製 <strong>Publishable key</strong>，以 <code>sb_publishable_</code> 開頭。欄位只貼值，不要變數名稱、引號和前後空白。</li>
+<li>改完變數後，到 <strong>Actions</strong> 選這個部署 workflow，用 <strong>Run workflow</strong> 在 <code>main</code> 再跑一次。日誌會分別列出出錯的欄位。</li>
+</ul>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br><span class="line">78</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">name:</span> <span class="string">Deploy</span> <span class="string">to</span> <span class="string">GitHub</span> <span class="string">Pages</span></span><br><span class="line"></span><br><span class="line"><span class="attr">on:</span></span><br><span class="line">  <span class="attr">push:</span></span><br><span class="line">    <span class="attr">branches:</span> [<span class="string">main</span>]</span><br><span class="line">  <span class="attr">workflow_dispatch:</span></span><br><span class="line"></span><br><span class="line"><span class="attr">permissions:</span></span><br><span class="line">  <span class="attr">contents:</span> <span class="string">read</span></span><br><span class="line"></span><br><span class="line"><span class="attr">concurrency:</span></span><br><span class="line">  <span class="attr">group:</span> <span class="string">pages</span></span><br><span class="line">  <span class="attr">cancel-in-progress:</span> <span class="literal">false</span></span><br><span class="line"></span><br><span class="line"><span class="attr">jobs:</span></span><br><span class="line">  <span class="attr">build:</span></span><br><span class="line">    <span class="attr">permissions:</span></span><br><span class="line">      <span class="attr">contents:</span> <span class="string">read</span></span><br><span class="line">      <span class="attr">pages:</span> <span class="string">read</span></span><br><span class="line">    <span class="attr">runs-on:</span> <span class="string">ubuntu-latest</span></span><br><span class="line">    <span class="attr">steps:</span></span><br><span class="line">      <span class="bullet">-</span> <span class="attr">uses:</span> <span class="string">actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1</span> <span class="comment"># v7.0.1</span></span><br><span class="line">        <span class="attr">with:</span></span><br><span class="line">          <span class="attr">persist-credentials:</span> <span class="literal">false</span></span><br><span class="line">      <span class="bullet">-</span> <span class="attr">uses:</span> <span class="string">actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce</span> <span class="comment"># v7.2.0</span></span><br><span class="line">        <span class="attr">with:</span></span><br><span class="line">          <span class="attr">node-version:</span> <span class="string">&#x27;22.23.3&#x27;</span></span><br><span class="line">          <span class="attr">cache:</span> <span class="string">npm</span></span><br><span class="line">          <span class="attr">cache-dependency-path:</span> <span class="string">package-lock.json</span></span><br><span class="line">      <span class="bullet">-</span> <span class="attr">id:</span> <span class="string">pages</span></span><br><span class="line">        <span class="attr">uses:</span> <span class="string">actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d</span> <span class="comment"># v6.0.0</span></span><br><span class="line">      <span class="bullet">-</span> <span class="attr">run:</span> <span class="string">npm</span> <span class="string">ci</span></span><br><span class="line">      <span class="bullet">-</span> <span class="attr">run:</span> <span class="string">npm</span> <span class="string">run</span> <span class="string">lint</span> <span class="string">--</span> <span class="string">src</span> <span class="string">--ignore-pattern</span> <span class="string">&#x27;**/*.d.ts&#x27;</span></span><br><span class="line">      <span class="bullet">-</span> <span class="attr">name:</span> <span class="string">Build</span> <span class="string">and</span> <span class="string">check</span> <span class="string">Pages</span> <span class="string">output</span></span><br><span class="line">        <span class="attr">run:</span> <span class="string">|</span></span><br><span class="line"><span class="string">          node --input-type=module &lt;&lt;&#x27;JS&#x27;</span></span><br><span class="line"><span class="string">          const url = process.env.VITE_SUPABASE_DATA_API_URL ?? &#x27;&#x27;</span></span><br><span class="line"><span class="string">          const key = process.env.VITE_SUPABASE_PUBLISHABLE_KEY ?? &#x27;&#x27;</span></span><br><span class="line"><span class="string">          const issues = []</span></span><br><span class="line"><span class="string"></span></span><br><span class="line">          <span class="string">if</span> <span class="string">(!url.trim())</span> &#123;</span><br><span class="line">            <span class="string">issues.push(&#x27;VITE_SUPABASE_DATA_API_URL</span> <span class="string">缺漏：請在</span> <span class="string">Repository</span> <span class="string">variables</span> <span class="string">新增。&#x27;)</span></span><br><span class="line">          &#125; <span class="string">else</span> <span class="string">if</span> <span class="string">(!/^https:\/\/[a-z0-9-]+\.supabase\.co\/rest\/v1\/?$/i.test(url))</span> &#123;</span><br><span class="line">            <span class="string">issues.push(&#x27;VITE_SUPABASE_DATA_API_URL</span> <span class="string">格式錯誤：請填</span> <span class="string">https://專案代號.supabase.co/rest/v1，移除外層引號與空白。&#x27;)</span></span><br><span class="line">          &#125;</span><br><span class="line"></span><br><span class="line">          <span class="string">if</span> <span class="string">(!key.trim())</span> &#123;</span><br><span class="line">            <span class="string">issues.push(&#x27;VITE_SUPABASE_PUBLISHABLE_KEY</span> <span class="string">缺漏：請在</span> <span class="string">Repository</span> <span class="string">variables</span> <span class="string">新增。&#x27;)</span></span><br><span class="line">          &#125; <span class="string">else</span> <span class="string">if</span> <span class="string">(!/^sb_publishable_[^\s&quot;&#x27;]+$/.test(key))</span> &#123;</span><br><span class="line">            <span class="string">issues.push(&#x27;VITE_SUPABASE_PUBLISHABLE_KEY</span> <span class="string">格式錯誤：請填</span> <span class="string">sb_publishable_</span> <span class="string">開頭的完整公開金鑰，移除外層引號與空白。&#x27;)</span></span><br><span class="line">          &#125;</span><br><span class="line"></span><br><span class="line">          <span class="string">for</span> <span class="string">(const</span> <span class="string">issue</span> <span class="string">of</span> <span class="string">issues)</span> <span class="string">console.error(`::error::$&#123;issue&#125;`)</span></span><br><span class="line">          <span class="string">if</span> <span class="string">(issues.length</span> <span class="string">&gt;</span> <span class="number">0</span><span class="string">)</span> <span class="string">process.exitCode</span> <span class="string">=</span> <span class="number">1</span></span><br><span class="line">          <span class="string">JS</span></span><br><span class="line">          <span class="string">npm</span> <span class="string">run</span> <span class="string">build</span></span><br><span class="line">          <span class="string">test</span> <span class="string">-f</span> <span class="string">dist/index.html</span></span><br><span class="line">          <span class="string">test</span> <span class="string">-f</span> <span class="string">dist/404.html</span></span><br><span class="line">        <span class="attr">env:</span></span><br><span class="line">          <span class="attr">VITE_SUPABASE_DATA_API_URL:</span> <span class="string">$&#123;&#123;</span> <span class="string">vars.VITE_SUPABASE_DATA_API_URL</span> <span class="string">&#125;&#125;</span></span><br><span class="line">          <span class="attr">VITE_SUPABASE_PUBLISHABLE_KEY:</span> <span class="string">$&#123;&#123;</span> <span class="string">vars.VITE_SUPABASE_PUBLISHABLE_KEY</span> <span class="string">&#125;&#125;</span></span><br><span class="line">          <span class="attr">PAGES_BASE_PATH:</span> <span class="string">$&#123;&#123;</span> <span class="string">steps.pages.outputs.base_path</span> <span class="string">&#125;&#125;/</span></span><br><span class="line">      <span class="bullet">-</span> <span class="attr">uses:</span> <span class="string">actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9</span> <span class="comment"># v5.0.0</span></span><br><span class="line">        <span class="attr">with:</span></span><br><span class="line">          <span class="attr">path:</span> <span class="string">dist</span></span><br><span class="line"></span><br><span class="line">  <span class="attr">deploy:</span></span><br><span class="line">    <span class="attr">needs:</span> <span class="string">build</span></span><br><span class="line">    <span class="attr">runs-on:</span> <span class="string">ubuntu-latest</span></span><br><span class="line">    <span class="attr">permissions:</span></span><br><span class="line">      <span class="attr">pages:</span> <span class="string">write</span></span><br><span class="line">      <span class="attr">id-token:</span> <span class="string">write</span></span><br><span class="line">    <span class="attr">environment:</span></span><br><span class="line">      <span class="attr">name:</span> <span class="string">github-pages</span></span><br><span class="line">      <span class="attr">url:</span> <span class="string">$&#123;&#123;</span> <span class="string">steps.deployment.outputs.page_url</span> <span class="string">&#125;&#125;</span></span><br><span class="line">    <span class="attr">steps:</span></span><br><span class="line">      <span class="bullet">-</span> <span class="attr">id:</span> <span class="string">deployment</span></span><br><span class="line">        <span class="attr">uses:</span> <span class="string">actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346</span> <span class="comment"># v5.0.1</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="步驟-4：提交並發布"><a href="#步驟-4：提交並發布" class="headerlink" title="步驟 4：提交並發布"></a>步驟 4：提交並發布</h2><p><code>main</code> 有新提交時會觸發 workflow。<code>workflow_dispatch</code> 也可以手動執行。第一次送出前，確認 Repo 裡有 <code>package-lock.json</code>，並排除 <code>.env</code>、<code>.env.local</code>、<code>node_modules/</code> 和 <code>dist/</code>。</p>
+<p>作品若還沒有 Git，在根目錄執行 <code>git init -b main</code>。先用 <code>git branch --show-current</code>、<code>git remote -v</code> 核對分支和遠端。第一次設定遠端時，執行 <code>git remote add origin https://github.com/你的帳號/你的Repo.git</code>。已經有 <code>origin</code> 時，先核對它指向自己的作品。</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">git check-ignore -v .<span class="built_in">env</span> .env.local dist/</span><br><span class="line">git add .</span><br><span class="line">git diff --cached --check</span><br><span class="line">git diff --cached --name-only</span><br><span class="line">git commit -m <span class="string">&quot;Deploy inventory app to GitHub Pages&quot;</span></span><br><span class="line">git push -u origin main</span><br></pre></td></tr></table></figure>
+
+<p><code>git check-ignore</code> 會列出這三個路徑的忽略規則。提交前看 staged 名單，確認裡面沒有環境檔或憑證。Push 之後到 <strong>Actions</strong> 打開該次 run，build 和 deploy 都要成功。再從 deploy job，或 <strong>Settings → Pages</strong>，打開公開網址。</p>
+<h2 id="步驟-5：從公開網址驗收重整與庫存-CRUD"><a href="#步驟-5：從公開網址驗收重整與庫存-CRUD" class="headerlink" title="步驟 5：從公開網址驗收重整與庫存 CRUD"></a>步驟 5：從公開網址驗收重整與庫存 CRUD</h2><p>用自己的練習沙箱和測試商品。打開 DevTools 的 <strong>Network</strong>，勾選 <strong>Preserve log</strong>。</p>
+<table>
+<thead>
+<tr>
+<th>操作</th>
+<th>預期結果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>查詢</td>
+<td>打開公開站台的商品列表，貼入練習帳號的 access token。產品頁的 GET 送到 Cloud 的 <code>/rest/v1/products</code>，列表請求回 200</td>
+</tr>
+<tr>
+<td>新增</td>
+<td>選分類，填自訂測試貨號、售價 199、庫存 12。POST 預期 201。記下商品 ID 和詳情網址</td>
+</tr>
+<tr>
+<td>檢查直接開啟</td>
+<td>在新分頁貼上原詳情網址，可加 <code>?check=reload#detail</code>。網址最後保留同一路徑、Query 和 fragment。重新貼 token 後應讀到商品</td>
+</tr>
+<tr>
+<td>更新與重整</td>
+<td>把庫存改為 18。PATCH 預期 200，Query 為 <code>id=eq.商品ID</code>。在詳情頁按重新整理、重新貼 token，GET 預期 200，畫面仍顯示 18 件</td>
+</tr>
+<tr>
+<td>刪除</td>
+<td>在詳情確認刪除自己的測試商品。DELETE 預期 200。再用相同 ID 查詢，預期 200 和空陣列，頁面顯示找不到商品</td>
+</tr>
+</tbody></table>
+<p>JS 或 CSS 回 404 時，先看建置後的資產路徑和 Pages 網址前綴。若只有重整失敗，到 Actions artifact 檢查 <code>404.html</code> 是否和 <code>index.html</code> 同一層。商品 API 回 401 或 403 時，access token 要來自同一個 Supabase Cloud 專案，而且仍有效。</p>
+<h2 id="常見狀況"><a href="#常見狀況" class="headerlink" title="常見狀況"></a>常見狀況</h2><table>
+<thead>
+<tr>
+<th>現象</th>
+<th>處理方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>JS 或 CSS 回 404</td>
+<td>建置後的資產路徑要帶 Pages 的前綴，例如 <code>/shopee-inventory-dashboard/</code>。Repo 名稱不同時，本機的 <code>PAGES_BASE_PATH</code> 改成那個名稱。Workflow 的 base 由 <code>configure-pages</code> 輸出，不要在 yml 裡寫死</td>
+</tr>
+<tr>
+<td>站內點詳情正常，直接貼網址或重整回到首頁</td>
+<td>Actions artifact 裡 <code>404.html</code> 要和 <code>index.html</code> 同一層。還原程式要在 <code>index.html</code> 的 module script 前面</td>
+</tr>
+<tr>
+<td>Network 第一份文件是 404，接著入口是 200</td>
+<td>直接開詳情時，Pages 會先找不到那個路徑。<code>404.html</code> 再帶回入口。最後網址要回到原本的詳情，含 Query 和 fragment</td>
+</tr>
+<tr>
+<td>Preview 重整正常，Pages 上重整不對</td>
+<td>Vite Preview 有自己的 SPA fallback。404 回退以 Pages 為準</td>
+</tr>
+<tr>
+<td>建置日誌寫 URL 缺漏或格式錯誤</td>
+<td>Repository variables 要有 <code>VITE_SUPABASE_DATA_API_URL</code>。值是 <code>https://專案代號.supabase.co/rest/v1</code>，尾端有 <code>/rest/v1</code>。不要外層引號或前後空白。本機 <code>.env</code>、Secrets、Environment variables 不會進這個步驟</td>
+</tr>
+<tr>
+<td>建置日誌寫金鑰缺漏或格式錯誤</td>
+<td>從同一個 Supabase 專案複製 Publishable key，以 <code>sb_publishable_</code> 開頭。欄位只貼值</td>
+</tr>
+<tr>
+<td>改了變數，舊的那次 run 仍失敗</td>
+<td>到 <strong>Actions</strong> 選部署 workflow，用 <strong>Run workflow</strong> 在 <code>main</code> 再跑一次。看新的那次日誌</td>
+</tr>
+<tr>
+<td>商品 API 回 401 或 403</td>
+<td>access token 要來自同一個 Supabase Cloud 專案，而且還沒過期。公開站重新整理後要再貼一次</td>
+</tr>
+<tr>
+<td><code>git check-ignore</code> 沒有列出 <code>.env</code> 或 <code>dist/</code></td>
+<td><code>.gitignore</code> 要忽略 <code>.env</code>、<code>.env.local</code>、<code>dist/</code>。已經進 staged 的環境檔先拿掉再提交</td>
+</tr>
+<tr>
+<td>push 被拒，遠端已有提交</td>
+<td>建立 Repo 時若勾了 README，遠端會比本機多一個提交。這份用空白 Repo，三個選項都不要勾</td>
+</tr>
+</tbody></table>
+<h2 id="完成"><a href="#完成" class="headerlink" title="完成"></a>完成</h2><p>公開網址上，用自己的測試商品走完之後：</p>
+<ol>
+<li>商品列表的 GET 送到 Cloud 的 <code>/rest/v1/products</code>，回 200。</li>
+<li>新增的 POST 回 201。售價 199、庫存 12。新分頁貼上詳情網址（可加 <code>?check=reload#detail</code>），路徑、Query、fragment 都還在。重新貼 token 後讀得到商品。</li>
+<li>庫存改成 18，PATCH 回 200，Query 含 <code>id=eq.商品ID</code>。詳情頁重新整理並再貼 token，GET 回 200，畫面仍是 18 件。</li>
+<li>刪掉自己的測試商品。DELETE 回 200。再用同一 ID 查詢是 200 和空陣列，頁面顯示找不到商品。測試商品沒有留在沙箱裡。</li>
+<li><code>dist/index.html</code> 和 <code>dist/404.html</code> 都在。Actions 的 build 和 deploy 都成功。</li>
+<li>README 寫下 GitHub Repo、Pages、Actions run 的網址，以及重整和 CRUD 的實際結果。OpenAPI 規格在 <code>public/openapi.yaml</code>。網址、截圖和文字裡不要出現 access token 和練習帳密。</li>
+</ol>
+<p>本機建置用步驟 2 那組指令。公開站以 Pages 的網址為準。</p>
+<p>同一個專案留著。下一份是 <a href="/course/restfulapivue-lab/023-2212935027">實驗 23：登入、JWT 與 Refresh Token</a>。</p>
+<h2 id="課後挑戰"><a href="#課後挑戰" class="headerlink" title="課後挑戰"></a>課後挑戰</h2><p>另開一個分支改 README，合併回 <code>main</code> 之後，看 Actions 會不會再跑一次部署。</p>
+
   </div>
   <!-- 原文链接/阅读更多：仅当page.link存在时显示 -->
   
@@ -4119,7 +4321,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   <article class="post white-box shadow floatable blur" id="comments">
     <span hidden>
-      <meta itemprop="discussionUrl" content="/course/restfulapivue-lab/025-6819557166.html#comments">
+      <meta itemprop="discussionUrl" content="/course/restfulapivue-lab/022-1926543607.html#comments">
     </span>
     <p ct><i class='fa-solid fa-comment'></i> 留言</p>
     
@@ -4148,22 +4350,6 @@ document.addEventListener('DOMContentLoaded', function () {
     
     
       
-
-
-<section class="widget recent desktop mobile shadow floatable blur pjax">
-  
-  <header>
-    
-      <i class="fa-solid fa-clock fa-fw" aria-hidden="true"></i><span class='name'>最近更新</span>
-    
-  </header>
-
-
-  <div class='content'>
-    <widget class="widget-wrapper recent post-list"><div class="widget-body fs14"><a class="item title" href="/posts/620545332/"><span class="title">【n8n系列|初稿】 14. 用 Webhook 接收官方帳號的訊息</span></a><a class="item title" href="/posts/2311946514/"><span class="title">【n8n系列|初稿】 13. 用社群節點送出第一則推播</span></a><a class="item title" href="/posts/1995052563/"><span class="title">【n8n系列|初稿】 12. 申請 LINE 官方帳號憑證並安裝社群節點</span></a><a class="item title" href="/posts/1382114482/"><span class="title">【n8n系列|初稿】 02. 使用 Google Agent Stdio 取得 LLM Keys</span></a><a class="item title" href="/posts/3226007112/"><span class="title">【n8n系列|初稿】 11. 透過 n8n 進行爬蟲</span></a><a class="item title" href="/posts/2508400473/"><span class="title">【n8n系列|初稿】 10. 整合 Apify 第三方爬蟲服務到 n8n</span></a><a class="item title" href="/posts/3665272490/"><span class="title">【n8n系列｜初稿】 01. 搭建自己的n8n服務 (Supabase + Cloud Run)</span></a><a class="item title" href="/posts/1331333060/"><span class="title">【n8n系列|初稿】 03. 第一支 n8n workflow： 聊天機器人</span></a><a class="item title" href="/posts/1345946501/"><span class="title">【n8n系列|初稿】 06. 申請 OpenRouter 並測試 API Key</span></a><a class="item title" href="/posts/2425482527/"><span class="title">【n8n系列|初稿】 09. 用 n8n 搭建 AI 客服機器人</span></a></div></widget>
-  </div>
-</section>
-
     
   
 
@@ -4175,10 +4361,171 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-  <div class="">
-    <!-- pjax占位 toc-->
-  </div>
+  <section class="widget toc-wrapper toc desktop mobile shadow floatable blur" id="toc-div" >
+    
+  <header>
+    
+      <i class="fa-solid fa-list fa-fw" aria-hidden="true"></i><span class='name'>文章目錄</span>
+    
+  </header>
 
+
+    <div class='content'>
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AD%B8%E7%BF%92%E7%9B%AE%E6%A8%99"><span class="toc-text">學習目標</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%96%8B%E5%A7%8B%E4%B9%8B%E5%89%8D"><span class="toc-text">開始之前</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-1%EF%BC%9A%E7%90%86%E8%A7%A3%E9%9D%9C%E6%85%8B%E9%83%A8%E7%BD%B2%E4%B8%A6%E8%A8%AD%E5%AE%9A-Vite-base"><span class="toc-text">步驟 1：理解靜態部署並設定 Vite base</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-2%EF%BC%9A%E8%AE%93%E7%9B%B4%E6%8E%A5%E9%96%8B%E5%95%9F%E8%88%87%E9%87%8D%E6%95%B4%E8%A9%B3%E6%83%85%E5%9B%9E%E5%88%B0-Vue"><span class="toc-text">步驟 2：讓直接開啟與重整詳情回到 Vue</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-3%EF%BC%9A%E5%9C%A8-GitHub-%E6%BA%96%E5%82%99-Repo-%E8%88%87-CI-%E8%A8%AD%E5%AE%9A"><span class="toc-text">步驟 3：在 GitHub 準備 Repo 與 CI 設定</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-4%EF%BC%9A%E6%8F%90%E4%BA%A4%E4%B8%A6%E7%99%BC%E5%B8%83"><span class="toc-text">步驟 4：提交並發布</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-5%EF%BC%9A%E5%BE%9E%E5%85%AC%E9%96%8B%E7%B6%B2%E5%9D%80%E9%A9%97%E6%94%B6%E9%87%8D%E6%95%B4%E8%88%87%E5%BA%AB%E5%AD%98-CRUD"><span class="toc-text">步驟 5：從公開網址驗收重整與庫存 CRUD</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B8%B8%E8%A6%8B%E7%8B%80%E6%B3%81"><span class="toc-text">常見狀況</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%8C%E6%88%90"><span class="toc-text">完成</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AA%B2%E5%BE%8C%E6%8C%91%E6%88%B0"><span class="toc-text">課後挑戰</span></a></li></ol>
+    </div>
+  </section>
+
+
+  
+  
+
+<section class="widget  list desktop mobile shadow floatable blur">
+  
+  <header>
+    
+      <a href='/course/restfulapivue-lab/'><i class="fa-solid fa-flask fa-fw" aria-hidden="true"></i><span class='name'>實驗教案</span></a>
+    
+  </header>
+
+
+  <div class='content'>
+    <ul class="list entry navigation">
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/014-2888973133" href="/course/restfulapivue-lab/014-2888973133"
+          
+          
+          active-action="action-courserestfulapivue-lab014-2888973133"
+          >
+          <div class='name'>
+            
+            Lab 14: Vuetify 01｜庫存管理系統
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/015-6153648518" href="/course/restfulapivue-lab/015-6153648518"
+          
+          
+          active-action="action-courserestfulapivue-lab015-6153648518"
+          >
+          <div class='name'>
+            
+            Lab 15: Vuetify 02｜檔案式路由與商品詳情
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/016-5801240252" href="/course/restfulapivue-lab/016-5801240252"
+          
+          
+          active-action="action-courserestfulapivue-lab016-5801240252"
+          >
+          <div class='name'>
+            
+            Lab 16: Vuetify 03｜響應式庫存介面
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/017-7716088808" href="/course/restfulapivue-lab/017-7716088808"
+          
+          
+          active-action="action-courserestfulapivue-lab017-7716088808"
+          >
+          <div class='name'>
+            
+            Lab 17: Vuetify 04｜Swagger UI 操作 Supabase Data API
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/018-2855336226" href="/course/restfulapivue-lab/018-2855336226"
+          
+          
+          active-action="action-courserestfulapivue-lab018-2855336226"
+          >
+          <div class='name'>
+            
+            Lab 18: Vuetify 05｜用 Axios 查詢 Supabase 商品
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/019-4957610935" href="/course/restfulapivue-lab/019-4957610935"
+          
+          
+          active-action="action-courserestfulapivue-lab019-4957610935"
+          >
+          <div class='name'>
+            
+            Lab 19: Vuetify 06｜用 Pinia 共享商品、分類與庫存狀態
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/020-4741049386" href="/course/restfulapivue-lab/020-4741049386"
+          
+          
+          active-action="action-courserestfulapivue-lab020-4741049386"
+          >
+          <div class='name'>
+            
+            Lab 20: Vuetify 07｜商品表單與持久化 CRUD
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/021-3729699233" href="/course/restfulapivue-lab/021-3729699233"
+          
+          
+          active-action="action-courserestfulapivue-lab021-3729699233"
+          >
+          <div class='name'>
+            
+            Lab 21: Vuetify 08｜重構 Axios 與 API Service
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/022-1926543607" href="/course/restfulapivue-lab/022-1926543607"
+          
+          
+          active-action="action-courserestfulapivue-lab022-1926543607"
+          >
+          <div class='name'>
+            
+            Lab 22: Vuetify 09｜用 Web History 部署到 GitHub Pages
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/023-2212935027" href="/course/restfulapivue-lab/023-2212935027"
+          
+          
+          active-action="action-courserestfulapivue-lab023-2212935027"
+          >
+          <div class='name'>
+            
+            Lab 23: Vuetify 10｜登入、JWT 與 Refresh Token
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/024-6819557166" href="/course/restfulapivue-lab/024-6819557166"
+          
+          
+          active-action="action-courserestfulapivue-lab024-6819557166"
+          >
+          <div class='name'>
+            
+            Lab 24: Vuetify 11｜自動續期、401 重試與資料列授權
+          </div>
+          
+        </a></li>
+      
+    </ul>
+  </div>
+</section>
 
   
 
@@ -4196,6 +4543,8 @@ document.addEventListener('DOMContentLoaded', function () {
 <div class="widget pjax"><!-- pjax占位 webinfo--></div>
 
 <div class="widget pjax"><!-- pjax占位 lastupdate--></div>
+
+<div class="widget pjax"><!-- pjax占位 recent--></div>
 
 <div class="widget pjax"><!-- pjax占位 tree--></div>
 

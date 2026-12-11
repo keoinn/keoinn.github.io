@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <!-- SEO相关 -->
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <link rel="canonical" href="https://keoinn.github.io/course/restfulapivue-lab/024-2212935027"/>
+  <link rel="canonical" href="https://keoinn.github.io/course/restfulapivue-lab/023-2212935027"/>
   <!-- 渲染优化 -->
     <meta http-equiv='x-dns-prefetch-control' content='on' />
       <link rel='dns-prefetch' href='https://unpkg.com'>
@@ -32,19 +32,19 @@
 
   <!-- feed -->
   <!-- 页面元数据 -->
-  <title>Wayne&#39;s 教室日誌</title>
+  <title>實驗 23：Vuetify 10 進階｜登入、JWT 與 Refresh Token - Wayne&#39;s 教室日誌</title>
   <meta name="keywords" content="null">
   <meta desc name="description" content="Recording the daily code snippets produced from work and research. - Wayne Chang - Wayne&#39;s 教室日誌">
   
 <meta property="og:type" content="website">
-<meta property="og:title" content="Wayne&#39;s 教室日誌">
-<meta property="og:url" content="https://keoinn.github.io/course/restfulapivue-lab/024-2212935027.html">
+<meta property="og:title" content="實驗 23：Vuetify 10 進階｜登入、JWT 與 Refresh Token">
+<meta property="og:url" content="https://keoinn.github.io/course/restfulapivue-lab/023-2212935027.html">
 <meta property="og:site_name" content="Wayne&#39;s 教室日誌">
-<meta property="og:description" content="Recording the daily code snippets produced from work and research.">
+<meta property="og:description" content="沿用實驗 22 的 shopee-inventory-dashboard。登入改走 Supabase Auth，商品請求改帶這次登入的 Access Token。Web History、Axios 商品服務、Pages 和同一個 Supabase Cloud 專案都留著。課堂約 60 分鐘。 目錄  學習目標 開始之前 步驟 1：先理解登入、JWT 與續期 步驟 2：用 Axios 呼叫 Auth">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png">
-<meta property="article:published_time" content="2026-12-11T16:54:17.242Z">
-<meta property="article:modified_time" content="2026-12-11T16:54:07.931Z">
+<meta property="article:published_time" content="2026-12-11T19:10:00.000Z">
+<meta property="article:modified_time" content="2026-12-11T19:20:43.747Z">
 <meta property="article:author" content="Wayne Chang">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png">
@@ -3266,7 +3266,7 @@ document.addEventListener('DOMContentLoaded', function () {
     root: "/",
     debug: "env",
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/image/2659360.svg","topic":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/10433048.png","project":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/2779789.png","banner":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/banner/books.jpg","loading":"https://api.iconify.design/eos-icons:three-dots-loading.svg?color=%231cd0fd","image_onerror":"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2rem' height='2rem' viewBox='0 0 24 24'%3E%3C!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --%3E%3Cpath fill='%23F44336' d='M22 12.698c-.002 1.47-.013 2.718-.096 3.743c-.097 1.19-.296 2.184-.74 3.009a4.2 4.2 0 0 1-.73.983c-.833.833-1.893 1.21-3.237 1.39C15.884 22 14.2 22 12.053 22h-.106c-2.148 0-3.83 0-5.144-.177c-1.343-.18-2.404-.557-3.236-1.39c-.738-.738-1.12-1.656-1.322-2.795c-.2-1.12-.236-2.512-.243-4.241Q1.999 12.737 2 12v-.054c0-2.148 0-3.83.177-5.144c.18-1.343.557-2.404 1.39-3.236s1.893-1.21 3.236-1.39c1.168-.157 2.67-.175 4.499-.177a.697.697 0 1 1 0 1.396c-1.855.002-3.234.018-4.313.163c-1.189.16-1.906.464-2.436.994S3.72 5.8 3.56 6.99C3.397 8.2 3.395 9.788 3.395 12v.784l.932-.814a2.14 2.14 0 0 1 2.922.097l3.99 3.99a1.86 1.86 0 0 0 2.385.207l.278-.195a2.79 2.79 0 0 1 3.471.209l2.633 2.37c.265-.557.423-1.288.507-2.32c.079-.972.09-2.152.091-3.63a.698.698 0 0 1 1.396 0' opacity='.5'/%3E%3Cpath fill='%23F44336' fill-rule='evenodd' d='M17.5 11c-2.121 0-3.182 0-3.841-.659S13 8.621 13 6.5s0-3.182.659-3.841S15.379 2 17.5 2s3.182 0 3.841.659S22 4.379 22 6.5s0 3.182-.659 3.841S19.621 11 17.5 11m-1.47-7.03a.75.75 0 1 0-1.06 1.06l1.47 1.47l-1.47 1.47a.75.75 0 0 0 1.06 1.06l1.47-1.47l1.47 1.47a.75.75 0 1 0 1.06-1.06L18.56 6.5l1.47-1.47a.75.75 0 0 0-1.06-1.06L17.5 5.44z' clip-rule='evenodd'/%3E%3C/svg%3E"},
-    lastupdate: new Date(1797015814184),
+    lastupdate: new Date(1797016851000),
     scroll_behavior: "smooth",
     cdn: {
       jquery: "https://unpkg.com/jquery@3.7.1/dist/jquery.min.js",
@@ -3336,7 +3336,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 
-    <script type="application/ld+json">[{"@context":"http://schema.org","@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},{"@context":"http://schema.org","@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","sameAs":["https://github.com/volantis-x"],"description":"Recording the daily code snippets produced from work and research."},{"@context":"http://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://keoinn.github.io/","name":"Wayne's 教室日誌"}}]},{"@context":"http://schema.org","@type":"WebSite","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","keywords":null,"description":"Recording the daily code snippets produced from work and research.","author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","description":"Recording the daily code snippets produced from work and research."},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"potentialAction":{"@type":"SearchAction","name":"Site Search","target":{"@type":"EntryPoint","urlTemplate":"https://keoinn.github.io?s={search_term_string}"},"query-input":"required name=search_term_string"}},{"@context":"http://schema.org","@type":"BlogPosting","description":"Recording the daily code snippets produced from work and research.","inLanguage":"zh-TW","mainEntityOfPage":{"@type":"WebPage","@id":"https://keoinn.github.io/course/restfulapivue-lab/024-2212935027.html"},"author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/"},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"url":"https://keoinn.github.io/course/restfulapivue-lab/024-2212935027.html","wordCount":0,"datePublished":"2026-12-11T16:54:17.242Z","dateModified":"2026-12-11T16:54:07.931Z","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}}]</script>
+    <script type="application/ld+json">[{"@context":"http://schema.org","@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},{"@context":"http://schema.org","@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","sameAs":["https://github.com/volantis-x"],"description":"Recording the daily code snippets produced from work and research."},{"@context":"http://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://keoinn.github.io/","name":"Wayne's 教室日誌"}}]},{"@context":"http://schema.org","@type":"WebSite","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","keywords":null,"description":"Recording the daily code snippets produced from work and research.","author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/","description":"Recording the daily code snippets produced from work and research."},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","url":"https://keoinn.github.io/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"potentialAction":{"@type":"SearchAction","name":"Site Search","target":{"@type":"EntryPoint","urlTemplate":"https://keoinn.github.io?s={search_term_string}"},"query-input":"required name=search_term_string"}},{"@context":"http://schema.org","@type":"BlogPosting","headline":"實驗 23：Vuetify 10 進階｜登入、JWT 與 Refresh Token","description":"Recording the daily code snippets produced from work and research.","inLanguage":"zh-TW","mainEntityOfPage":{"@type":"WebPage","@id":"https://keoinn.github.io/course/restfulapivue-lab/023-2212935027.html"},"author":{"@type":"Person","name":"Wayne Chang","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://keoinn.github.io/"},"publisher":{"@type":"Organization","name":"Wayne's 教室日誌","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"url":"https://keoinn.github.io/course/restfulapivue-lab/023-2212935027.html","wordCount":0,"datePublished":"2026-12-11T19:10:00.000Z","dateModified":"2026-12-11T19:20:43.747Z","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}}]</script>
   <!-- import head_end begin -->
   <!-- import head_end end -->
   <!-- Custom Files headEnd begin-->
@@ -4008,13 +4008,13 @@ document.addEventListener('DOMContentLoaded', function () {
 <div id="l_main" class=''>
   <article itemscope itemtype="http://schema.org/Article" class="article post white-box reveal md shadow floatable blur article-type-page" id="page" itemscope itemprop="blogPost">
   <!-- 结构化数据：统一解码永久链接 -->
-  <link itemprop="mainEntityOfPage" href="https://keoinn.github.io/course/restfulapivue-lab/024-2212935027.html">
+  <link itemprop="mainEntityOfPage" href="https://keoinn.github.io/course/restfulapivue-lab/023-2212935027.html">
   <!-- 结构化数据：发布者信息（隐藏） -->
   <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
     <meta itemprop="name" content="Wayne&#39;s 教室日誌">
   </span>
   <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-    <meta itemprop="name" content="Wayne&#39;s 教室日誌">
+    <meta itemprop="name" content="實驗 23：Vuetify 10 進階｜登入、JWT 與 Refresh Token">
     <meta itemprop="description" content="Recording the daily code snippets produced from work and research.">
   </span>
   <!-- 文章顶部元信息：标题、作者、日期等（复用子模板） -->
@@ -4026,10 +4026,61 @@ document.addEventListener('DOMContentLoaded', function () {
     
     
     
-      <h1 class="hidden" itemprop="name headline">
-        2026年12月12日
+      <h1 class="title allow-select" itemprop="name headline">
+        實驗 23：Vuetify 10 進階｜登入、JWT 與 Refresh Token
       </h1>
     
+    
+    <div class='new-meta-box'>
+      
+        
+          
+<div class='new-meta-item author' itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <a itemprop="url" class='author' href="https://keoinn.github.io/" rel="nofollow" alt="author">
+    <img itemprop="image" src="https://gcore.jsdelivr.net/gh/keoinn/personalcdn/images/assets/avatars/cb_avatar.webp" class="lazyload" data-srcset="https://gcore.jsdelivr.net/gh/keoinn/personalcdn/images/assets/avatars/cb_avatar.webp" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="author">
+    <p itemprop="name">Wayne Chang</p>
+  </a>
+</div>
+
+        
+      
+        
+          
+
+
+        
+      
+        
+          <div class="new-meta-item date" itemprop="dateCreated datePublished" datetime="2026-12-12T03:10:00+08:00">
+  <a class='notlink'>
+    <i class="fa-solid fa-calendar-alt fa-fw" aria-hidden="true"></i>
+    <p>發表於：2026年12月12日</p>
+  </a>
+</div>
+
+        
+      
+        
+          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-12-12T03:20:43+08:00">
+  <a class='notlink'>
+    <i class="fa-solid fa-edit fa-fw" aria-hidden="true"></i>
+    <p>更新於：2026年12月12日</p>
+  </a>
+</div>
+
+        
+      
+        
+          
+
+
+
+        
+      
+      <!-- Custom Files topMeta begin-->
+      
+      <!-- Custom Files topMeta end-->
+    </div>
     
   </div>
 
@@ -4038,7 +4089,151 @@ document.addEventListener('DOMContentLoaded', function () {
   <div id="layoutHelper-page-plugins"></div>
   <!-- 文章核心内容区 -->
   <div id="post-body" itemprop="articleBody">
-    
+    <p>沿用實驗 22 的 <code>shopee-inventory-dashboard</code>。登入改走 Supabase Auth，商品請求改帶這次登入的 Access Token。Web History、Axios 商品服務、Pages 和同一個 Supabase Cloud 專案都留著。課堂約 60 分鐘。</p>
+<p><strong>目錄</strong></p>
+<ul>
+<li><a href="#%E5%AD%B8%E7%BF%92%E7%9B%AE%E6%A8%99">學習目標</a></li>
+<li><a href="#%E9%96%8B%E5%A7%8B%E4%B9%8B%E5%89%8D">開始之前</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-1%E5%85%88%E7%90%86%E8%A7%A3%E7%99%BB%E5%85%A5jwt-%E8%88%87%E7%BA%8C%E6%9C%9F">步驟 1：先理解登入、JWT 與續期</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-2%E7%94%A8-axios-%E5%91%BC%E5%8F%AB-auth%E5%86%8D%E7%94%A8-pinia-%E7%AE%A1%E7%90%86%E7%99%BB%E5%85%A5">步驟 2：用 Axios 呼叫 Auth，再用 Pinia 管理登入</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-3%E5%88%87%E6%8F%9B%E5%95%86%E5%93%81%E8%AB%8B%E6%B1%82%E7%9A%84-token-%E4%BE%86%E6%BA%90">步驟 3：切換商品請求的 Token 來源</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-4%E5%BB%BA%E7%AB%8B%E7%99%BB%E5%85%A5%E9%A0%81%E7%99%BB%E5%87%BA%E6%93%8D%E4%BD%9C%E5%8F%8A%E5%B0%8E%E8%A6%BD%E5%AE%88%E8%A1%9B">步驟 4：建立登入頁、登出操作及導覽守衛</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-5%E9%97%9C%E9%96%89%E5%AF%A6%E9%A9%97-17-%E7%9A%84%E9%96%8B%E7%99%BC%E7%94%A8%E5%8F%96-token-%E5%85%A5%E5%8F%A3">步驟 5：關閉實驗 17 的開發用取 token 入口</a></li>
+<li><a href="#%E6%AD%A5%E9%A9%9F-6%E5%9C%A8%E8%87%AA%E5%B7%B1%E7%9A%84-supabase-cloud-%E9%A9%97%E6%94%B6">步驟 6：在自己的 Supabase Cloud 驗收</a></li>
+<li><a href="#%E5%B8%B8%E8%A6%8B%E7%8B%80%E6%B3%81">常見狀況</a></li>
+<li><a href="#%E5%AE%8C%E6%88%90">完成</a></li>
+<li><a href="#%E8%AA%B2%E5%BE%8C%E6%8C%91%E6%88%B0">課後挑戰</a></li>
+</ul>
+<h2 id="學習目標"><a href="#學習目標" class="headerlink" title="學習目標"></a>學習目標</h2><ol>
+<li>Authentication 確認使用者是誰。Authorization 決定可以讀寫哪些資料。Router guard 管導覽，Data API 驗證 JWT，RLS 判斷能不能碰到那一列。</li>
+<li>登入把帳密送到 Auth 的 <code>password</code> grant，拿回短效 Access Token。JWT 有 Header、Payload、Signature。Payload 可以解碼，簽章由服務端驗證。</li>
+<li>這份只把 Access Token、到期時間、使用者 ID 放進 <code>sessionStorage</code>。自動續期留到下一份。登出要求 Auth 結束這個 Session。已簽發的 Access Token 在到期前仍可能有效。</li>
+<li>商品請求改讀 Auth Store 的 token。使用者登出、到期或換帳號時，舊請求會取消，共用的商品資料會清空。</li>
+<li>未登入進商品、分類、總覽會到登入頁。登入成功回到原本的站內頁。Pinia 要在 Router 之前註冊。</li>
+</ol>
+<h2 id="開始之前"><a href="#開始之前" class="headerlink" title="開始之前"></a>開始之前</h2><p>用 VS Code 打開實驗 22 的專案，在同一個根目錄操作。</p>
+<p>實驗 17 建立的練習帳號要已確認 Email，而且能用 Email 和密碼登入這個 Supabase Cloud 專案。</p>
+<p>Axios、Pinia、Cloud Data API URL、publishable key 都留著。Auth 的入口是同一專案的 <code>/auth/v1</code>。GitHub Actions 的兩個公開變數沿用實驗 22。</p>
+<p>若先前裝過 <code>@supabase/supabase-js</code>，在作品根目錄執行 <code>npm uninstall @supabase/supabase-js</code>。登出舊版，或清掉該分頁的站台儲存，再重開。</p>
+<h2 id="步驟-1：先理解登入、JWT-與續期"><a href="#步驟-1：先理解登入、JWT-與續期" class="headerlink" title="步驟 1：先理解登入、JWT 與續期"></a>步驟 1：先理解登入、JWT 與續期</h2><p>Authentication 確認使用者是誰。Authorization 決定可以讀寫哪些資料。Vue Router guard 控制導覽。Supabase Data API 驗證 JWT。資料庫 RLS 判斷能不能存取資料列。</p>
+<p>登入時，Axios 把帳密送到 Supabase Auth 的 <code>password</code> grant。成功後，Auth 回傳短效 Access Token。JWT 由 Header、Payload、Signature 組成。Payload 可以解碼。簽章由服務端驗證。</p>
+<p>Refresh Token 用來取得新的 Access Token。這份只保存 Access Token、到期時間和使用者 ID。自動續期、換發失敗，以及多個請求共用一次續期，留到下一份。</p>
+<p>登出時，Axios 用目前的 Bearer token 要求 Auth 結束當前 Session。已經簽發的 Access Token 在到期前仍可能有效。<a target="_blank" rel="noopener" href="https://supabase.com/docs/guides/auth/sessions">Supabase Sessions</a> · <a target="_blank" rel="noopener" href="https://supabase.com/docs/reference/javascript/auth-signout">Supabase 登出</a></p>
+<h2 id="步驟-2：用-Axios-呼叫-Auth，再用-Pinia-管理登入"><a href="#步驟-2：用-Axios-呼叫-Auth，再用-Pinia-管理登入" class="headerlink" title="步驟 2：用 Axios 呼叫 Auth，再用 Pinia 管理登入"></a>步驟 2：用 Axios 呼叫 Auth，再用 Pinia 管理登入</h2><p>Auth 和 Data API 各有一個 Axios instance。兩者共用同一專案的公開金鑰。登入送出 Email 和密碼。登出帶 <code>Authorization: Bearer &lt;access_token&gt;</code>。</p>
+<p><code>sessionStorage</code> 用來恢復同一個分頁的登入，只保存到期前可用的 Access Token 和畫面需要的 metadata。同源的 JavaScript 讀得到它，只用教學帳號。資料庫仍以 API 驗證和 RLS 為準。</p>
+<p>建立或整份換掉下面兩個檔。</p>
+<p><code>src/api/supabaseAuth.js</code>：</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> axios <span class="keyword">from</span> <span class="string">&#x27;axios&#x27;</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">const</span> apiUrl = <span class="keyword">import</span>.<span class="property">meta</span>.<span class="property">env</span>.<span class="property">VITE_SUPABASE_DATA_API_URL</span> ?? <span class="string">&#x27;&#x27;</span></span><br><span class="line"><span class="keyword">const</span> key = <span class="keyword">import</span>.<span class="property">meta</span>.<span class="property">env</span>.<span class="property">VITE_SUPABASE_PUBLISHABLE_KEY</span> ?? <span class="string">&#x27;&#x27;</span></span><br><span class="line"><span class="keyword">const</span> isCloudApi = <span class="regexp">/^https:\/\/[a-z0-9-]+\.supabase\.co\/rest\/v1\/?$/i</span>.<span class="title function_">test</span>(apiUrl)</span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">const</span> authStorageKey = <span class="string">`shopee-inventory:auth:<span class="subst">$&#123;apiUrl&#125;</span>`</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">const</span> authHttp = axios.<span class="title function_">create</span>(&#123;</span><br><span class="line">    <span class="attr">baseURL</span>: isCloudApi ? <span class="string">`<span class="subst">$&#123;<span class="keyword">new</span> URL(apiUrl).origin&#125;</span>/auth/v1`</span> : <span class="literal">undefined</span>,</span><br><span class="line">    <span class="attr">timeout</span>: <span class="number">8000</span>,</span><br><span class="line">&#125;)</span><br><span class="line"></span><br><span class="line">authHttp.<span class="property">interceptors</span>.<span class="property">request</span>.<span class="title function_">use</span>(<span class="function"><span class="params">config</span> =&gt;</span> &#123;</span><br><span class="line">    <span class="keyword">if</span> (!isCloudApi || !key.<span class="title function_">startsWith</span>(<span class="string">&#x27;sb_publishable_&#x27;</span>)) &#123;</span><br><span class="line">        <span class="keyword">throw</span> <span class="keyword">new</span> <span class="title class_">Error</span>(<span class="string">&#x27;請檢查 Supabase Cloud URL 與 publishable key，並重啟 Vite。&#x27;</span>)</span><br><span class="line">    &#125;</span><br><span class="line">    config.<span class="property">headers</span>.<span class="title function_">set</span>(<span class="string">&#x27;apikey&#x27;</span>, key)</span><br><span class="line">    <span class="keyword">return</span> config</span><br><span class="line">&#125;)</span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">async</span> <span class="keyword">function</span> <span class="title function_">signInWithPassword</span>(<span class="params">email, password</span>) &#123;</span><br><span class="line">    <span class="keyword">const</span> &#123; data &#125; = <span class="keyword">await</span> authHttp.<span class="title function_">post</span>(<span class="string">&#x27;token&#x27;</span>, &#123; email, password &#125;, &#123;</span><br><span class="line">        <span class="attr">params</span>: &#123; <span class="attr">grant_type</span>: <span class="string">&#x27;password&#x27;</span> &#125;,</span><br><span class="line">    &#125;)</span><br><span class="line">    <span class="keyword">return</span> data</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">async</span> <span class="keyword">function</span> <span class="title function_">signOutSession</span>(<span class="params">token</span>) &#123;</span><br><span class="line">    <span class="keyword">await</span> authHttp.<span class="title function_">post</span>(<span class="string">&#x27;logout&#x27;</span>, <span class="literal">undefined</span>, &#123;</span><br><span class="line">        <span class="attr">params</span>: &#123; <span class="attr">scope</span>: <span class="string">&#x27;local&#x27;</span> &#125;,</span><br><span class="line">        <span class="attr">headers</span>: &#123; <span class="title class_">Authorization</span>: <span class="string">`Bearer <span class="subst">$&#123;token&#125;</span>`</span> &#125;,</span><br><span class="line">    &#125;)</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<p><code>src/stores/auth.js</code>：</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br><span class="line">78</span><br><span class="line">79</span><br><span class="line">80</span><br><span class="line">81</span><br><span class="line">82</span><br><span class="line">83</span><br><span class="line">84</span><br><span class="line">85</span><br><span class="line">86</span><br><span class="line">87</span><br><span class="line">88</span><br><span class="line">89</span><br><span class="line">90</span><br><span class="line">91</span><br><span class="line">92</span><br><span class="line">93</span><br><span class="line">94</span><br><span class="line">95</span><br><span class="line">96</span><br><span class="line">97</span><br><span class="line">98</span><br><span class="line">99</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> &#123; defineStore &#125; <span class="keyword">from</span> <span class="string">&#x27;pinia&#x27;</span></span><br><span class="line"><span class="keyword">import</span> &#123; computed, onScopeDispose, ref &#125; <span class="keyword">from</span> <span class="string">&#x27;vue&#x27;</span></span><br><span class="line"><span class="keyword">import</span> &#123; authStorageKey, signInWithPassword, signOutSession &#125; <span class="keyword">from</span> <span class="string">&#x27;@/api/supabaseAuth.js&#x27;</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">const</span> useAuthStore = <span class="title function_">defineStore</span>(<span class="string">&#x27;auth&#x27;</span>, <span class="function">() =&gt;</span> &#123;</span><br><span class="line">    <span class="keyword">const</span> session = <span class="title function_">ref</span>(<span class="literal">null</span>)</span><br><span class="line">    <span class="keyword">const</span> pending = <span class="title function_">ref</span>(<span class="literal">false</span>)</span><br><span class="line">    <span class="keyword">const</span> token = <span class="title function_">computed</span>(<span class="function">() =&gt;</span> session.<span class="property">value</span>?.<span class="property">token</span> ?? <span class="string">&#x27;&#x27;</span>)</span><br><span class="line">    <span class="keyword">const</span> userId = <span class="title function_">computed</span>(<span class="function">() =&gt;</span> session.<span class="property">value</span>?.<span class="property">userId</span> ?? <span class="literal">null</span>)</span><br><span class="line">    <span class="keyword">let</span> expiryTimer</span><br><span class="line"></span><br><span class="line">    <span class="keyword">function</span> <span class="title function_">clearSession</span>(<span class="params"></span>) &#123;</span><br><span class="line">        <span class="built_in">clearTimeout</span>(expiryTimer)</span><br><span class="line">        session.<span class="property">value</span> = <span class="literal">null</span></span><br><span class="line">        <span class="keyword">try</span> &#123;</span><br><span class="line">            <span class="variable language_">sessionStorage</span>.<span class="title function_">removeItem</span>(authStorageKey)</span><br><span class="line">        &#125; <span class="keyword">catch</span> &#123;</span><br><span class="line">            <span class="comment">// The in-memory session has already been cleared.</span></span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">function</span> <span class="title function_">applySession</span>(<span class="params">value</span>) &#123;</span><br><span class="line">        <span class="built_in">clearTimeout</span>(expiryTimer)</span><br><span class="line">        session.<span class="property">value</span> = value</span><br><span class="line">        expiryTimer = <span class="built_in">setTimeout</span>(clearSession, <span class="title class_">Math</span>.<span class="title function_">max</span>(<span class="number">0</span>, value.<span class="property">expiresAt</span> - <span class="title class_">Date</span>.<span class="title function_">now</span>()))</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">function</span> <span class="title function_">restoreSession</span>(<span class="params"></span>) &#123;</span><br><span class="line">        <span class="keyword">try</span> &#123;</span><br><span class="line">            <span class="keyword">const</span> raw = <span class="variable language_">sessionStorage</span>.<span class="title function_">getItem</span>(authStorageKey)</span><br><span class="line">            <span class="keyword">if</span> (!raw) <span class="keyword">return</span></span><br><span class="line"></span><br><span class="line">            <span class="keyword">const</span> value = <span class="title class_">JSON</span>.<span class="title function_">parse</span>(raw)</span><br><span class="line">            <span class="keyword">if</span> (value?.<span class="property">token</span> &amp;&amp; value.<span class="property">userId</span> &amp;&amp; <span class="title class_">Number</span>.<span class="built_in">isFinite</span>(value.<span class="property">expiresAt</span>)</span><br><span class="line">                &amp;&amp; value.<span class="property">expiresAt</span> &gt; <span class="title class_">Date</span>.<span class="title function_">now</span>()) &#123;</span><br><span class="line">                <span class="title function_">applySession</span>(value)</span><br><span class="line">                <span class="keyword">return</span></span><br><span class="line">            &#125;</span><br><span class="line">        &#125; <span class="keyword">catch</span> &#123;</span><br><span class="line">            <span class="comment">// Storage may be unavailable or contain invalid data.</span></span><br><span class="line">        &#125;</span><br><span class="line">        <span class="title function_">clearSession</span>()</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">async</span> <span class="keyword">function</span> <span class="title function_">signIn</span>(<span class="params">email, password</span>) &#123;</span><br><span class="line">        <span class="keyword">if</span> (pending.<span class="property">value</span>) <span class="keyword">return</span></span><br><span class="line"></span><br><span class="line">        pending.<span class="property">value</span> = <span class="literal">true</span></span><br><span class="line">        <span class="keyword">try</span> &#123;</span><br><span class="line">            <span class="keyword">const</span> data = <span class="keyword">await</span> <span class="title function_">signInWithPassword</span>(email, password)</span><br><span class="line">            <span class="keyword">const</span> lifetime = <span class="title class_">Number</span>(data.<span class="property">expires_in</span>)</span><br><span class="line">            <span class="keyword">if</span> (!data.<span class="property">access_token</span> || !data.<span class="property">user</span>?.<span class="property">id</span> || !<span class="title class_">Number</span>.<span class="built_in">isFinite</span>(lifetime) || lifetime &lt;= <span class="number">0</span>) &#123;</span><br><span class="line">                <span class="keyword">throw</span> <span class="keyword">new</span> <span class="title class_">Error</span>(<span class="string">&#x27;登入回應缺少有效的 Session 資訊。&#x27;</span>)</span><br><span class="line">            &#125;</span><br><span class="line"></span><br><span class="line">            <span class="keyword">const</span> value = &#123;</span><br><span class="line">                <span class="attr">token</span>: data.<span class="property">access_token</span>,</span><br><span class="line">                <span class="attr">userId</span>: data.<span class="property">user</span>.<span class="property">id</span>,</span><br><span class="line">                <span class="attr">expiresAt</span>: <span class="title class_">Date</span>.<span class="title function_">now</span>() + lifetime * <span class="number">1000</span>,</span><br><span class="line">            &#125;</span><br><span class="line">            <span class="title function_">applySession</span>(value)</span><br><span class="line">            <span class="keyword">try</span> &#123;</span><br><span class="line">                <span class="variable language_">sessionStorage</span>.<span class="title function_">setItem</span>(authStorageKey, <span class="title class_">JSON</span>.<span class="title function_">stringify</span>(value))</span><br><span class="line">            &#125; <span class="keyword">catch</span> &#123;</span><br><span class="line">                <span class="comment">// The current page can still use the in-memory session.</span></span><br><span class="line">            &#125;</span><br><span class="line">        &#125; <span class="keyword">catch</span> (error) &#123;</span><br><span class="line">            <span class="keyword">const</span> status = error.<span class="property">response</span>?.<span class="property">status</span></span><br><span class="line">            <span class="keyword">if</span> (!status) <span class="keyword">throw</span> error</span><br><span class="line"></span><br><span class="line">            <span class="keyword">const</span> message = status === <span class="number">429</span> ? <span class="string">&#x27;嘗試次數過多，請稍後再試。&#x27;</span> : <span class="string">&#x27;無法登入，請確認練習帳密或稍後再試。&#x27;</span></span><br><span class="line">            <span class="keyword">throw</span> <span class="keyword">new</span> <span class="title class_">Error</span>(message, &#123; <span class="attr">cause</span>: error &#125;)</span><br><span class="line">        &#125; <span class="keyword">finally</span> &#123;</span><br><span class="line">            pending.<span class="property">value</span> = <span class="literal">false</span></span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">async</span> <span class="keyword">function</span> <span class="title function_">signOut</span>(<span class="params"></span>) &#123;</span><br><span class="line">        <span class="keyword">if</span> (pending.<span class="property">value</span>) <span class="keyword">return</span></span><br><span class="line"></span><br><span class="line">        <span class="keyword">const</span> currentToken = token.<span class="property">value</span></span><br><span class="line">        pending.<span class="property">value</span> = <span class="literal">true</span></span><br><span class="line">        <span class="keyword">try</span> &#123;</span><br><span class="line">            <span class="keyword">if</span> (currentToken) <span class="keyword">await</span> <span class="title function_">signOutSession</span>(currentToken)</span><br><span class="line">        &#125; <span class="keyword">catch</span> (error) &#123;</span><br><span class="line">            <span class="keyword">if</span> (error.<span class="property">response</span>?.<span class="property">status</span> !== <span class="number">401</span>) &#123;</span><br><span class="line">                <span class="keyword">throw</span> <span class="keyword">new</span> <span class="title class_">Error</span>(<span class="string">&#x27;伺服器登出未確認，本分頁已清除登入。&#x27;</span>, &#123; <span class="attr">cause</span>: error &#125;)</span><br><span class="line">            &#125;</span><br><span class="line">        &#125; <span class="keyword">finally</span> &#123;</span><br><span class="line">            <span class="title function_">clearSession</span>()</span><br><span class="line">            pending.<span class="property">value</span> = <span class="literal">false</span></span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="title function_">restoreSession</span>()</span><br><span class="line">    <span class="title function_">onScopeDispose</span>(<span class="function">() =&gt;</span> <span class="built_in">clearTimeout</span>(expiryTimer))</span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> &#123; token, userId, pending, signIn, signOut &#125;</span><br><span class="line">&#125;)</span><br></pre></td></tr></table></figure>
+
+<p>Auth Store 只讓還沒到期的登入在同一個分頁恢復。計時器到點會清掉登入，這時重新登入即可。Network 的登入回應含憑證。分享畫面前遮掉帳密和回應內容。</p>
+<h2 id="步驟-3：切換商品請求的-Token-來源"><a href="#步驟-3：切換商品請求的-Token-來源" class="headerlink" title="步驟 3：切換商品請求的 Token 來源"></a>步驟 3：切換商品請求的 Token 來源</h2><p>原本的頁面用 <code>useSandbox()</code> 拿 token。現在改由 Auth Store 提供。庫存 Store 和查詢 composable 監聽使用者 ID。使用者登出、到期或更換帳號時，舊請求會取消，共用資料會清空。</p>
+<p>用下面三份整份換掉。</p>
+<p><code>src/composables/useSandbox.js</code>：</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> &#123; storeToRefs &#125; <span class="keyword">from</span> <span class="string">&#x27;pinia&#x27;</span></span><br><span class="line"><span class="keyword">import</span> &#123; useAuthStore &#125; <span class="keyword">from</span> <span class="string">&#x27;@/stores/auth.js&#x27;</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">function</span> <span class="title function_">useSandbox</span>(<span class="params"></span>) &#123;</span><br><span class="line">    <span class="keyword">const</span> &#123; token, userId &#125; = <span class="title function_">storeToRefs</span>(<span class="title function_">useAuthStore</span>())</span><br><span class="line">    <span class="keyword">return</span> &#123; token, userId &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<p><code>src/stores/inventory.js</code>：</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br><span class="line">78</span><br><span class="line">79</span><br><span class="line">80</span><br><span class="line">81</span><br><span class="line">82</span><br><span class="line">83</span><br><span class="line">84</span><br><span class="line">85</span><br><span class="line">86</span><br><span class="line">87</span><br><span class="line">88</span><br><span class="line">89</span><br><span class="line">90</span><br><span class="line">91</span><br><span class="line">92</span><br><span class="line">93</span><br><span class="line">94</span><br><span class="line">95</span><br><span class="line">96</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> &#123; defineStore &#125; <span class="keyword">from</span> <span class="string">&#x27;pinia&#x27;</span></span><br><span class="line"><span class="keyword">import</span> &#123; computed, onScopeDispose, ref, shallowRef, watch &#125; <span class="keyword">from</span> <span class="string">&#x27;vue&#x27;</span></span><br><span class="line"><span class="keyword">import</span> &#123; deleteProduct, loadInventory, saveProduct &#125; <span class="keyword">from</span> <span class="string">&#x27;@/api/inventoryReads.js&#x27;</span></span><br><span class="line"><span class="keyword">import</span> &#123; useSandbox &#125; <span class="keyword">from</span> <span class="string">&#x27;@/composables/useSandbox.js&#x27;</span></span><br><span class="line"><span class="keyword">import</span> &#123; isLowStock &#125; <span class="keyword">from</span> <span class="string">&#x27;@/composables/useStaticInventory.js&#x27;</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">const</span> useInventoryStore = <span class="title function_">defineStore</span>(<span class="string">&#x27;inventory&#x27;</span>, <span class="function">() =&gt;</span> &#123;</span><br><span class="line">    <span class="keyword">const</span> &#123; token, userId &#125; = <span class="title function_">useSandbox</span>()</span><br><span class="line">    <span class="keyword">const</span> products = <span class="title function_">shallowRef</span>([])</span><br><span class="line">    <span class="keyword">const</span> categories = <span class="title function_">shallowRef</span>([])</span><br><span class="line">    <span class="keyword">const</span> status = <span class="title function_">ref</span>(<span class="string">&#x27;idle&#x27;</span>)</span><br><span class="line">    <span class="keyword">const</span> error = <span class="title function_">ref</span>(<span class="string">&#x27;&#x27;</span>)</span><br><span class="line">    <span class="keyword">const</span> saving = <span class="title function_">ref</span>(<span class="literal">false</span>)</span><br><span class="line">    <span class="keyword">let</span> activeMutation</span><br><span class="line">    <span class="keyword">let</span> active</span><br><span class="line"></span><br><span class="line">    <span class="keyword">const</span> productCount = <span class="title function_">computed</span>(<span class="function">() =&gt;</span> products.<span class="property">value</span>.<span class="property">length</span>)</span><br><span class="line">    <span class="keyword">const</span> totalStock = <span class="title function_">computed</span>(<span class="function">() =&gt;</span> products.<span class="property">value</span>.<span class="title function_">reduce</span>(<span class="function">(<span class="params">sum, item</span>) =&gt;</span> sum + item.<span class="property">stock</span>, <span class="number">0</span>))</span><br><span class="line">    <span class="keyword">const</span> lowStockCount = <span class="title function_">computed</span>(<span class="function">() =&gt;</span> products.<span class="property">value</span>.<span class="title function_">filter</span>(<span class="function"><span class="params">item</span> =&gt;</span> <span class="title function_">isLowStock</span>(item.<span class="property">stock</span>)).<span class="property">length</span>)</span><br><span class="line"></span><br><span class="line">    <span class="keyword">async</span> <span class="keyword">function</span> <span class="title function_">load</span>(<span class="params"></span>) &#123;</span><br><span class="line">        <span class="keyword">if</span> (!token.<span class="property">value</span> || active) <span class="keyword">return</span></span><br><span class="line"></span><br><span class="line">        <span class="keyword">const</span> controller = <span class="keyword">new</span> <span class="title class_">AbortController</span>()</span><br><span class="line">        active = controller</span><br><span class="line">        status.<span class="property">value</span> = <span class="string">&#x27;loading&#x27;</span></span><br><span class="line">        error.<span class="property">value</span> = <span class="string">&#x27;&#x27;</span></span><br><span class="line">        <span class="keyword">try</span> &#123;</span><br><span class="line">            <span class="keyword">const</span> result = <span class="keyword">await</span> <span class="title function_">loadInventory</span>(token.<span class="property">value</span>, controller.<span class="property">signal</span>)</span><br><span class="line">            <span class="keyword">if</span> (active !== controller) <span class="keyword">return</span></span><br><span class="line"></span><br><span class="line">            products.<span class="property">value</span> = result.<span class="property">products</span></span><br><span class="line">            categories.<span class="property">value</span> = result.<span class="property">categories</span></span><br><span class="line">            status.<span class="property">value</span> = <span class="string">&#x27;ready&#x27;</span></span><br><span class="line">        &#125; <span class="keyword">catch</span> (error_) &#123;</span><br><span class="line">            <span class="keyword">if</span> (active !== controller) <span class="keyword">return</span></span><br><span class="line"></span><br><span class="line">            error.<span class="property">value</span> = error_.<span class="property">message</span></span><br><span class="line">            status.<span class="property">value</span> = <span class="string">&#x27;error&#x27;</span></span><br><span class="line">        &#125; <span class="keyword">finally</span> &#123;</span><br><span class="line">            <span class="keyword">if</span> (active === controller) active = <span class="literal">undefined</span></span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">async</span> <span class="keyword">function</span> <span class="title function_">mutate</span>(<span class="params">write</span>) &#123;</span><br><span class="line">        <span class="keyword">if</span> (!token.<span class="property">value</span>) <span class="keyword">throw</span> <span class="keyword">new</span> <span class="title class_">Error</span>(<span class="string">&#x27;請先連線沙箱。&#x27;</span>)</span><br><span class="line">        <span class="keyword">if</span> (saving.<span class="property">value</span>) <span class="keyword">throw</span> <span class="keyword">new</span> <span class="title class_">Error</span>(<span class="string">&#x27;上一個操作還在處理。&#x27;</span>)</span><br><span class="line"></span><br><span class="line">        <span class="keyword">const</span> controller = <span class="keyword">new</span> <span class="title class_">AbortController</span>()</span><br><span class="line">        activeMutation = controller</span><br><span class="line">        saving.<span class="property">value</span> = <span class="literal">true</span></span><br><span class="line">        <span class="keyword">try</span> &#123;</span><br><span class="line">            <span class="keyword">const</span> row = <span class="keyword">await</span> <span class="title function_">write</span>(token.<span class="property">value</span>, controller.<span class="property">signal</span>)</span><br><span class="line">            <span class="keyword">if</span> (activeMutation !== controller) <span class="keyword">throw</span> <span class="keyword">new</span> <span class="title class_">Error</span>(<span class="string">&#x27;沙箱已切換，請重新查詢。&#x27;</span>)</span><br><span class="line"></span><br><span class="line">            active?.<span class="title function_">abort</span>()</span><br><span class="line">            active = <span class="literal">undefined</span></span><br><span class="line">            <span class="keyword">await</span> <span class="title function_">load</span>()</span><br><span class="line">            <span class="keyword">if</span> (activeMutation !== controller) <span class="keyword">throw</span> <span class="keyword">new</span> <span class="title class_">Error</span>(<span class="string">&#x27;沙箱已切換，請重新查詢。&#x27;</span>)</span><br><span class="line">            <span class="keyword">return</span> row</span><br><span class="line">        &#125; <span class="keyword">finally</span> &#123;</span><br><span class="line">            <span class="keyword">if</span> (activeMutation === controller) &#123;</span><br><span class="line">                activeMutation = <span class="literal">undefined</span></span><br><span class="line">                saving.<span class="property">value</span> = <span class="literal">false</span></span><br><span class="line">            &#125;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">function</span> <span class="title function_">save</span>(<span class="params">id, body</span>) &#123;</span><br><span class="line">        <span class="keyword">return</span> <span class="title function_">mutate</span>(<span class="function">(<span class="params">activeToken, signal</span>) =&gt;</span> <span class="title function_">saveProduct</span>(activeToken, id, body, signal))</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">function</span> <span class="title function_">remove</span>(<span class="params">id</span>) &#123;</span><br><span class="line">        <span class="keyword">return</span> <span class="title function_">mutate</span>(<span class="function">(<span class="params">activeToken, signal</span>) =&gt;</span> <span class="title function_">deleteProduct</span>(activeToken, id, signal))</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="title function_">watch</span>(userId, <span class="function">() =&gt;</span> &#123;</span><br><span class="line">        activeMutation?.<span class="title function_">abort</span>()</span><br><span class="line">        activeMutation = <span class="literal">undefined</span></span><br><span class="line">        saving.<span class="property">value</span> = <span class="literal">false</span></span><br><span class="line">        active?.<span class="title function_">abort</span>()</span><br><span class="line">        active = <span class="literal">undefined</span></span><br><span class="line">        products.<span class="property">value</span> = []</span><br><span class="line">        categories.<span class="property">value</span> = []</span><br><span class="line">        error.<span class="property">value</span> = <span class="string">&#x27;&#x27;</span></span><br><span class="line">        status.<span class="property">value</span> = <span class="string">&#x27;idle&#x27;</span></span><br><span class="line">        <span class="keyword">if</span> (token.<span class="property">value</span>) <span class="keyword">void</span> <span class="title function_">load</span>()</span><br><span class="line">    &#125;, &#123; <span class="attr">immediate</span>: <span class="literal">true</span>, <span class="attr">flush</span>: <span class="string">&#x27;sync&#x27;</span> &#125;)</span><br><span class="line"></span><br><span class="line">    <span class="title function_">onScopeDispose</span>(<span class="function">() =&gt;</span> &#123;</span><br><span class="line">        active?.<span class="title function_">abort</span>()</span><br><span class="line">        activeMutation?.<span class="title function_">abort</span>()</span><br><span class="line">    &#125;)</span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> &#123; products, categories, status, error, productCount, totalStock, lowStockCount, load, saving, save, remove &#125;</span><br><span class="line">&#125;)</span><br></pre></td></tr></table></figure>
+
+<p><code>src/composables/useApiQuery.js</code>：</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> &#123; onMounted, onScopeDispose, ref, shallowRef, watch &#125; <span class="keyword">from</span> <span class="string">&#x27;vue&#x27;</span></span><br><span class="line"><span class="keyword">import</span> &#123; useSandbox &#125; <span class="keyword">from</span> <span class="string">&#x27;@/composables/useSandbox.js&#x27;</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">function</span> <span class="title function_">useApiQuery</span>(<span class="params">load, queryKey</span>) &#123;</span><br><span class="line">    <span class="keyword">const</span> &#123; token, userId &#125; = <span class="title function_">useSandbox</span>()</span><br><span class="line">    <span class="keyword">const</span> data = <span class="title function_">shallowRef</span>(<span class="literal">null</span>)</span><br><span class="line">    <span class="keyword">const</span> loading = <span class="title function_">ref</span>(<span class="literal">false</span>)</span><br><span class="line">    <span class="keyword">const</span> error = <span class="title function_">ref</span>(<span class="string">&#x27;&#x27;</span>)</span><br><span class="line">    <span class="keyword">let</span> active</span><br><span class="line"></span><br><span class="line">    <span class="keyword">async</span> <span class="keyword">function</span> <span class="title function_">reload</span>(<span class="params"></span>) &#123;</span><br><span class="line">        active?.<span class="title function_">abort</span>()</span><br><span class="line">        data.<span class="property">value</span> = <span class="literal">null</span></span><br><span class="line">        error.<span class="property">value</span> = <span class="string">&#x27;&#x27;</span></span><br><span class="line">        loading.<span class="property">value</span> = <span class="title class_">Boolean</span>(token.<span class="property">value</span>)</span><br><span class="line">        <span class="keyword">if</span> (!token.<span class="property">value</span>) <span class="keyword">return</span></span><br><span class="line"></span><br><span class="line">        <span class="keyword">const</span> controller = <span class="keyword">new</span> <span class="title class_">AbortController</span>()</span><br><span class="line">        active = controller</span><br><span class="line">        <span class="keyword">try</span> &#123;</span><br><span class="line">            <span class="keyword">const</span> result = <span class="keyword">await</span> <span class="title function_">load</span>(token.<span class="property">value</span>, controller.<span class="property">signal</span>)</span><br><span class="line">            <span class="keyword">if</span> (!controller.<span class="property">signal</span>.<span class="property">aborted</span>) data.<span class="property">value</span> = result</span><br><span class="line">        &#125; <span class="keyword">catch</span> (error_) &#123;</span><br><span class="line">            <span class="keyword">if</span> (controller.<span class="property">signal</span>.<span class="property">aborted</span>) <span class="keyword">return</span></span><br><span class="line">            error.<span class="property">value</span> = error_.<span class="property">message</span></span><br><span class="line">        &#125; <span class="keyword">finally</span> &#123;</span><br><span class="line">            <span class="keyword">if</span> (active === controller) &#123;</span><br><span class="line">                active = <span class="literal">undefined</span></span><br><span class="line">                loading.<span class="property">value</span> = <span class="literal">false</span></span><br><span class="line">            &#125;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="title function_">onMounted</span>(reload)</span><br><span class="line">    <span class="title function_">watch</span>(queryKey ? [userId, queryKey] : userId, reload, &#123; <span class="attr">flush</span>: <span class="string">&#x27;sync&#x27;</span> &#125;)</span><br><span class="line">    <span class="title function_">onScopeDispose</span>(<span class="function">() =&gt;</span> active?.<span class="title function_">abort</span>())</span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> &#123; token, userId, data, loading, error, reload &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<p>若做過伺服器分頁，在 <code>src/pages/products/server.vue</code> 從 <code>useApiQuery(...)</code> 的回傳多解構 <code>userId</code>，並把 <code>watch(token, ...)</code> 改成 <code>watch(userId, ...)</code>。模板的 <code>v-if=&quot;token&quot;</code> 留著。</p>
+<p><code>src/api/http.js</code> 的 request interceptor 仍加上公開金鑰。<code>requestRows()</code> 仍把當次 token 放進 Authorization。這份遇到 401，先登出、重新登入，再重試讀取。寫入若逾時，先查有沒有存成功，再決定要不要送一次。403 則檢查資料表授權和 RLS。</p>
+<h2 id="步驟-4：建立登入頁、登出操作及導覽守衛"><a href="#步驟-4：建立登入頁、登出操作及導覽守衛" class="headerlink" title="步驟 4：建立登入頁、登出操作及導覽守衛"></a>步驟 4：建立登入頁、登出操作及導覽守衛</h2><p>進入受保護頁面時，Router 讀取已恢復的登入狀態。未登入就轉到登入頁，成功後回到原本的站內頁面。登出會要求 Supabase 結束目前 Session，並清掉這個分頁的登入狀態。已經發出的 Access Token 在到期前仍可能有效。<a target="_blank" rel="noopener" href="https://supabase.com/docs/reference/javascript/auth-signout">Supabase signOut</a></p>
+<p>新增 <code>src/pages/login.vue</code>，並整份換掉登入狀態元件和 Router。</p>
+<p><code>src/pages/login.vue</code>：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br></pre></td><td class="code"><pre><span class="line">&lt;script setup&gt;</span><br><span class="line">    import &#123; storeToRefs &#125; from &#x27;pinia&#x27;</span><br><span class="line">    import &#123; ref &#125; from &#x27;vue&#x27;</span><br><span class="line">    import &#123; useRoute, useRouter &#125; from &#x27;vue-router&#x27;</span><br><span class="line">    import &#123; useAuthStore &#125; from &#x27;@/stores/auth.js&#x27;</span><br><span class="line"></span><br><span class="line">    const auth = useAuthStore()</span><br><span class="line">    const &#123; pending &#125; = storeToRefs(auth)</span><br><span class="line">    const route = useRoute()</span><br><span class="line">    const router = useRouter()</span><br><span class="line">    const email = ref(&#x27;&#x27;)</span><br><span class="line">    const password = ref(&#x27;&#x27;)</span><br><span class="line">    const message = ref(&#x27;&#x27;)</span><br><span class="line"></span><br><span class="line">    async function submit() &#123;</span><br><span class="line">        if (pending.value) return</span><br><span class="line">        message.value = &#x27;&#x27;</span><br><span class="line">        try &#123;</span><br><span class="line">            await auth.signIn(email.value.trim(), password.value)</span><br><span class="line">            const next = route.query.next</span><br><span class="line">            const destination = typeof next === &#x27;string&#x27; &amp;&amp; /^\/(?:dashboard|categories|products)(?:[/?#]|$)/.test(next)</span><br><span class="line">                &amp;&amp; !next.includes(&#x27;\\&#x27;) ? next : &#x27;/products&#x27;</span><br><span class="line">            await router.replace(destination)</span><br><span class="line">        &#125; catch (error) &#123;</span><br><span class="line">            message.value = error.message</span><br><span class="line">        &#125; finally &#123;</span><br><span class="line">            password.value = &#x27;&#x27;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line">&lt;/script&gt;</span><br><span class="line"></span><br><span class="line">&lt;template&gt;</span><br><span class="line">    &lt;v-card class=&quot;mx-auto pa-6&quot; max-width=&quot;480&quot; title=&quot;登入庫存工作台&quot;&gt;</span><br><span class="line">        &lt;form @submit.prevent=&quot;submit&quot;&gt;</span><br><span class="line">            &lt;v-text-field v-model=&quot;email&quot; autocomplete=&quot;username&quot; label=&quot;電子郵件&quot; required type=&quot;email&quot; /&gt;</span><br><span class="line">            &lt;v-text-field v-model=&quot;password&quot; autocomplete=&quot;current-password&quot; label=&quot;密碼&quot; required type=&quot;password&quot; /&gt;</span><br><span class="line"></span><br><span class="line">            &lt;v-alert v-if=&quot;message&quot; class=&quot;mb-4&quot; role=&quot;alert&quot; type=&quot;error&quot; variant=&quot;tonal&quot;&gt;</span><br><span class="line">                &#123;&#123; message &#125;&#125;</span><br><span class="line">            &lt;/v-alert&gt;</span><br><span class="line"></span><br><span class="line">            &lt;v-btn color=&quot;primary&quot; :disabled=&quot;pending&quot; :loading=&quot;pending&quot; type=&quot;submit&quot;&gt;登入&lt;/v-btn&gt;</span><br><span class="line">        &lt;/form&gt;</span><br><span class="line">    &lt;/v-card&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+
+<p>不論登入成功或失敗，密碼欄位都會清空。<code>next</code> 只接受站內的 <code>/dashboard</code>、<code>/categories</code>、<code>/products</code>。其他路徑回到 <code>/products</code>。</p>
+<p><code>src/components/SandboxConnection.vue</code>：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br></pre></td><td class="code"><pre><span class="line">&lt;script setup&gt;</span><br><span class="line">    import &#123; storeToRefs &#125; from &#x27;pinia&#x27;</span><br><span class="line">    import &#123; ref &#125; from &#x27;vue&#x27;</span><br><span class="line">    import &#123; useRouter &#125; from &#x27;vue-router&#x27;</span><br><span class="line">    import &#123; useAuthStore &#125; from &#x27;@/stores/auth.js&#x27;</span><br><span class="line"></span><br><span class="line">    const auth = useAuthStore()</span><br><span class="line">    const &#123; userId, pending &#125; = storeToRefs(auth)</span><br><span class="line">    const router = useRouter()</span><br><span class="line">    const message = ref(&#x27;&#x27;)</span><br><span class="line"></span><br><span class="line">    async function logout() &#123;</span><br><span class="line">        message.value = &#x27;&#x27;</span><br><span class="line">        try &#123;</span><br><span class="line">            await auth.signOut()</span><br><span class="line">            await router.replace(&#x27;/login&#x27;)</span><br><span class="line">        &#125; catch (error) &#123;</span><br><span class="line">            message.value = error.message</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line">&lt;/script&gt;</span><br><span class="line"></span><br><span class="line">&lt;template&gt;</span><br><span class="line">    &lt;div class=&quot;mb-4&quot;&gt;</span><br><span class="line">        &lt;div v-if=&quot;userId&quot; class=&quot;d-flex align-center ga-2&quot;&gt;</span><br><span class="line">            &lt;span&gt;已登入&lt;/span&gt;</span><br><span class="line">            &lt;v-btn :disabled=&quot;pending&quot; size=&quot;small&quot; variant=&quot;text&quot; @click=&quot;logout&quot;&gt;登出&lt;/v-btn&gt;</span><br><span class="line">        &lt;/div&gt;</span><br><span class="line"></span><br><span class="line">        &lt;v-btn v-else to=&quot;/login&quot; variant=&quot;text&quot;&gt;前往登入&lt;/v-btn&gt;</span><br><span class="line"></span><br><span class="line">        &lt;v-alert v-if=&quot;message&quot; role=&quot;alert&quot; type=&quot;error&quot; variant=&quot;tonal&quot;&gt;&#123;&#123; message &#125;&#125;&lt;/v-alert&gt;</span><br><span class="line">    &lt;/div&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+
+<p><code>src/router/index.js</code>：</p>
+<figure class="highlight js"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> &#123; createRouter, createWebHistory &#125; <span class="keyword">from</span> <span class="string">&#x27;vue-router&#x27;</span></span><br><span class="line"><span class="keyword">import</span> &#123; routes &#125; <span class="keyword">from</span> <span class="string">&#x27;vue-router/auto-routes&#x27;</span></span><br><span class="line"><span class="keyword">import</span> &#123; useAuthStore &#125; <span class="keyword">from</span> <span class="string">&#x27;@/stores/auth.js&#x27;</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">const</span> router = <span class="title function_">createRouter</span>(&#123;</span><br><span class="line">    <span class="attr">history</span>: <span class="title function_">createWebHistory</span>(<span class="keyword">import</span>.<span class="property">meta</span>.<span class="property">env</span>.<span class="property">BASE_URL</span>),</span><br><span class="line">    routes,</span><br><span class="line">&#125;)</span><br><span class="line"></span><br><span class="line">router.<span class="title function_">beforeEach</span>(<span class="function"><span class="params">to</span> =&gt;</span> &#123;</span><br><span class="line">    <span class="keyword">const</span> auth = <span class="title function_">useAuthStore</span>()</span><br><span class="line"></span><br><span class="line">    <span class="keyword">if</span> (to.<span class="property">path</span> === <span class="string">&#x27;/login&#x27;</span> &amp;&amp; auth.<span class="property">userId</span>) <span class="keyword">return</span> <span class="string">&#x27;/products&#x27;</span></span><br><span class="line">    <span class="keyword">const</span> needsAuth = <span class="regexp">/^\/(?:products|categories|dashboard)(?:\/|$)/</span>.<span class="title function_">test</span>(to.<span class="property">path</span>)</span><br><span class="line">    <span class="keyword">if</span> (needsAuth &amp;&amp; !auth.<span class="property">userId</span>) <span class="keyword">return</span> &#123; <span class="attr">path</span>: <span class="string">&#x27;/login&#x27;</span>, <span class="attr">query</span>: &#123; <span class="attr">next</span>: to.<span class="property">fullPath</span> &#125; &#125;</span><br><span class="line">    <span class="keyword">return</span> <span class="literal">true</span></span><br><span class="line">&#125;)</span><br><span class="line"></span><br><span class="line"><span class="keyword">export</span> <span class="keyword">default</span> router</span><br></pre></td></tr></table></figure>
+
+<p>已登入再開 <code>/login</code>，會到 <code>/products</code>。未登入進商品、分類、總覽，會到 <code>/login</code>，Query 帶 <code>next</code>。</p>
+<p>Pinia 要先於 Router 註冊。打開 <code>src/plugins/index.js</code>，確認 <code>registerPlugins(app)</code> 裡的 <code>app.use(pinia)</code> 在 <code>app.use(router)</code> 前面。若用鏈式寫法，把 <code>.use(pinia)</code> 放在 <code>.use(router)</code> 之前。</p>
+<h2 id="步驟-5：關閉實驗-17-的開發用取-token-入口"><a href="#步驟-5：關閉實驗-17-的開發用取-token-入口" class="headerlink" title="步驟 5：關閉實驗 17 的開發用取 token 入口"></a>步驟 5：關閉實驗 17 的開發用取 token 入口</h2><p>登入表單已經能建立 Session。API 操作卡留著 API 概念和 Swagger 入口，拿掉取 token 按鈕。同時關掉 Vite 的舊登入 middleware。</p>
+<p>整份換掉 <code>src/pages/api-practice.vue</code>。再從 <code>vite.config.mjs</code> 移除 <code>lessonToken</code> 的 import，以及 <code>plugins</code> 裡的 <code>lessonToken()</code>。實驗 22 的 base、HTML 建置入口和其他 plugins 留著。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line">&lt;script setup&gt;</span><br><span class="line">    const swaggerUrl = import.meta.env.DEV ? &#x27;/swagger.html&#x27; : null</span><br><span class="line">&lt;/script&gt;</span><br><span class="line"></span><br><span class="line">&lt;template&gt;</span><br><span class="line">    &lt;section&gt;</span><br><span class="line">        &lt;h1 class=&quot;text-h4 mb-4&quot;&gt;API 操作卡&lt;/h1&gt;</span><br><span class="line"></span><br><span class="line">        &lt;v-card class=&quot;pa-4&quot; variant=&quot;outlined&quot;&gt;</span><br><span class="line">            &lt;p&gt;登入後，在商品頁完成新增、查詢、修改和刪除，再用 DevTools Network 核對請求。&lt;/p&gt;</span><br><span class="line"></span><br><span class="line">            &lt;v-btn v-if=&quot;swaggerUrl&quot; class=&quot;mt-4&quot; :href=&quot;swaggerUrl&quot; rel=&quot;noopener&quot; target=&quot;_blank&quot;&gt;</span><br><span class="line">                開啟 Swagger UI</span><br><span class="line">            &lt;/v-btn&gt;</span><br><span class="line">        &lt;/v-card&gt;</span><br><span class="line">    &lt;/section&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+
+<h2 id="步驟-6：在自己的-Supabase-Cloud-驗收"><a href="#步驟-6：在自己的-Supabase-Cloud-驗收" class="headerlink" title="步驟 6：在自己的 Supabase Cloud 驗收"></a>步驟 6：在自己的 Supabase Cloud 驗收</h2><p>在作品根目錄執行。第一行檢查這份改過的程式，第二行建置，第三行啟動開發伺服器。Vite 若已在跑，先停掉再重開。</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">npm run lint -- src --ignore-pattern <span class="string">&#x27;**/*.d.ts&#x27;</span></span><br><span class="line">npm run build</span><br><span class="line">npm run dev</span><br></pre></td></tr></table></figure>
+
+<ol>
+<li>用新分頁直接開 <code>/products</code>。要到登入頁。Network 不該有商品 GET。</li>
+<li>先輸入錯誤密碼，確認畫面上有提示。再用練習帳號登入。Network 要有 <code>/auth/v1/token?grant_type=password</code>。成功後回到商品列表。同一個專案的 Data API GET 回 200。</li>
+<li>新增一件測試商品，開詳情按重新整理。Access Token 還沒到期時，同一個分頁維持登入。改庫存後再用 GET 確認，最後刪掉測試商品。</li>
+<li>在商品頁按「登出」，回到登入頁。再開原詳情網址，要再次登入。</li>
+<li>Network 要有 <code>POST /auth/v1/logout?scope=local</code>。成功後，這個分頁不再保存登入資料。服務端暫時連不上時，這個分頁一樣清掉登入，並顯示服務端登出尚未確認。</li>
+<li>課堂若要看到期：在隔離的教學沙箱等 Access Token 到期後重新整理。要回到登入頁。Network 裡還沒有 <code>grant_type=refresh_token</code>。分享證據時遮掉帳密和 Auth 回應。</li>
+</ol>
+<h2 id="常見狀況"><a href="#常見狀況" class="headerlink" title="常見狀況"></a>常見狀況</h2><table>
+<thead>
+<tr>
+<th>現象</th>
+<th>處理方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>未登入仍看得到商品</td>
+<td><code>beforeEach</code> 在沒有 <code>userId</code> 時要轉到 <code>/login</code>，並帶 <code>next</code></td>
+</tr>
+<tr>
+<td>登入成功卻停在登入頁，或 guard 沒生效</td>
+<td><code>src/plugins/index.js</code> 裡 <code>app.use(pinia)</code> 要在 <code>app.use(router)</code> 前面</td>
+</tr>
+<tr>
+<td>畫面還在貼 token</td>
+<td><code>SandboxConnection.vue</code> 和 <code>login.vue</code> 換成步驟 4 那兩份</td>
+</tr>
+<tr>
+<td>登入出現「嘗試次數過多，請稍後再試。」</td>
+<td>Auth 回 429。等一下再試</td>
+</tr>
+<tr>
+<td>登入出現「無法登入，請確認練習帳密或稍後再試。」</td>
+<td>練習帳號要已確認 Email，而且是這個 Cloud 專案的帳號</td>
+</tr>
+<tr>
+<td>一送出就說檢查 Cloud URL 與 publishable key</td>
+<td><code>.env</code> 的 Data API URL 要是 <code>https://….supabase.co/rest/v1</code>，金鑰以 <code>sb_publishable_</code> 開頭。改過 <code>.env</code> 要重開 Vite</td>
+</tr>
+<tr>
+<td>商品 API 回 401</td>
+<td>先登出、再登入，然後重試讀取。寫入若逾時，先查商品在不在，再決定要不要重送</td>
+</tr>
+<tr>
+<td>商品 API 回 403</td>
+<td>看資料表授權和 RLS</td>
+</tr>
+<tr>
+<td>登出出現「伺服器登出未確認，本分頁已清除登入。」</td>
+<td><code>logout</code> 沒成功，而且不是 401。這個分頁的登入已經清掉</td>
+</tr>
+<tr>
+<td>重整後回到登入頁，Network 沒有 <code>refresh_token</code></td>
+<td>這份到期就清掉登入，不換發。重新登入即可</td>
+</tr>
+<tr>
+<td>操作卡還有取 token 按鈕</td>
+<td><code>api-practice.vue</code> 換成步驟 5 那份。<code>vite.config.mjs</code> 拿掉 <code>lessonToken</code> 的 import 和 <code>lessonToken()</code></td>
+</tr>
+</tbody></table>
+<h2 id="完成"><a href="#完成" class="headerlink" title="完成"></a>完成</h2><p>開發伺服器用練習帳號走完之後：</p>
+<ol>
+<li>新分頁直接開 <code>/products</code> 會到登入頁，而且沒有商品 GET。</li>
+<li>錯誤密碼有提示。練習帳號登入後，<code>/auth/v1/token?grant_type=password</code> 成功，商品列表的 GET 回 200。</li>
+<li>同一個分頁在 Access Token 到期前重整，仍是登入狀態。測試商品有改過庫存，最後已刪掉，沒有留在沙箱裡。</li>
+<li>登出後回到登入頁。原詳情網址會再要求登入。Network 有 <code>POST /auth/v1/logout?scope=local</code>。</li>
+<li>截圖和文字裡沒有帳密，也沒有 Auth 回應內容。</li>
+</ol>
+<p>同一個專案留著。下一份是 <a href="/course/restfulapivue-lab/024-6819557166">實驗 24：自動續期、401 重試與資料列授權</a>。</p>
+<h2 id="課後挑戰"><a href="#課後挑戰" class="headerlink" title="課後挑戰"></a>課後挑戰</h2><p>在 README 記下每一項驗收結果。若實驗 22 的 Pages 還在，用公開網址再走一次登入、詳情重整、CRUD 和登出。</p>
+
   </div>
   <!-- 原文链接/阅读更多：仅当page.link存在时显示 -->
   
@@ -4119,7 +4314,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   <article class="post white-box shadow floatable blur" id="comments">
     <span hidden>
-      <meta itemprop="discussionUrl" content="/course/restfulapivue-lab/024-2212935027.html#comments">
+      <meta itemprop="discussionUrl" content="/course/restfulapivue-lab/023-2212935027.html#comments">
     </span>
     <p ct><i class='fa-solid fa-comment'></i> 留言</p>
     
@@ -4148,22 +4343,6 @@ document.addEventListener('DOMContentLoaded', function () {
     
     
       
-
-
-<section class="widget recent desktop mobile shadow floatable blur pjax">
-  
-  <header>
-    
-      <i class="fa-solid fa-clock fa-fw" aria-hidden="true"></i><span class='name'>最近更新</span>
-    
-  </header>
-
-
-  <div class='content'>
-    <widget class="widget-wrapper recent post-list"><div class="widget-body fs14"><a class="item title" href="/posts/620545332/"><span class="title">【n8n系列|初稿】 14. 用 Webhook 接收官方帳號的訊息</span></a><a class="item title" href="/posts/2311946514/"><span class="title">【n8n系列|初稿】 13. 用社群節點送出第一則推播</span></a><a class="item title" href="/posts/1995052563/"><span class="title">【n8n系列|初稿】 12. 申請 LINE 官方帳號憑證並安裝社群節點</span></a><a class="item title" href="/posts/1382114482/"><span class="title">【n8n系列|初稿】 02. 使用 Google Agent Stdio 取得 LLM Keys</span></a><a class="item title" href="/posts/3226007112/"><span class="title">【n8n系列|初稿】 11. 透過 n8n 進行爬蟲</span></a><a class="item title" href="/posts/2508400473/"><span class="title">【n8n系列|初稿】 10. 整合 Apify 第三方爬蟲服務到 n8n</span></a><a class="item title" href="/posts/3665272490/"><span class="title">【n8n系列｜初稿】 01. 搭建自己的n8n服務 (Supabase + Cloud Run)</span></a><a class="item title" href="/posts/1331333060/"><span class="title">【n8n系列|初稿】 03. 第一支 n8n workflow： 聊天機器人</span></a><a class="item title" href="/posts/1345946501/"><span class="title">【n8n系列|初稿】 06. 申請 OpenRouter 並測試 API Key</span></a><a class="item title" href="/posts/2425482527/"><span class="title">【n8n系列|初稿】 09. 用 n8n 搭建 AI 客服機器人</span></a></div></widget>
-  </div>
-</section>
-
     
   
 
@@ -4175,10 +4354,171 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-  <div class="">
-    <!-- pjax占位 toc-->
-  </div>
+  <section class="widget toc-wrapper toc desktop mobile shadow floatable blur" id="toc-div" >
+    
+  <header>
+    
+      <i class="fa-solid fa-list fa-fw" aria-hidden="true"></i><span class='name'>文章目錄</span>
+    
+  </header>
 
+
+    <div class='content'>
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AD%B8%E7%BF%92%E7%9B%AE%E6%A8%99"><span class="toc-text">學習目標</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%96%8B%E5%A7%8B%E4%B9%8B%E5%89%8D"><span class="toc-text">開始之前</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-1%EF%BC%9A%E5%85%88%E7%90%86%E8%A7%A3%E7%99%BB%E5%85%A5%E3%80%81JWT-%E8%88%87%E7%BA%8C%E6%9C%9F"><span class="toc-text">步驟 1：先理解登入、JWT 與續期</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-2%EF%BC%9A%E7%94%A8-Axios-%E5%91%BC%E5%8F%AB-Auth%EF%BC%8C%E5%86%8D%E7%94%A8-Pinia-%E7%AE%A1%E7%90%86%E7%99%BB%E5%85%A5"><span class="toc-text">步驟 2：用 Axios 呼叫 Auth，再用 Pinia 管理登入</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-3%EF%BC%9A%E5%88%87%E6%8F%9B%E5%95%86%E5%93%81%E8%AB%8B%E6%B1%82%E7%9A%84-Token-%E4%BE%86%E6%BA%90"><span class="toc-text">步驟 3：切換商品請求的 Token 來源</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-4%EF%BC%9A%E5%BB%BA%E7%AB%8B%E7%99%BB%E5%85%A5%E9%A0%81%E3%80%81%E7%99%BB%E5%87%BA%E6%93%8D%E4%BD%9C%E5%8F%8A%E5%B0%8E%E8%A6%BD%E5%AE%88%E8%A1%9B"><span class="toc-text">步驟 4：建立登入頁、登出操作及導覽守衛</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-5%EF%BC%9A%E9%97%9C%E9%96%89%E5%AF%A6%E9%A9%97-17-%E7%9A%84%E9%96%8B%E7%99%BC%E7%94%A8%E5%8F%96-token-%E5%85%A5%E5%8F%A3"><span class="toc-text">步驟 5：關閉實驗 17 的開發用取 token 入口</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A5%E9%A9%9F-6%EF%BC%9A%E5%9C%A8%E8%87%AA%E5%B7%B1%E7%9A%84-Supabase-Cloud-%E9%A9%97%E6%94%B6"><span class="toc-text">步驟 6：在自己的 Supabase Cloud 驗收</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B8%B8%E8%A6%8B%E7%8B%80%E6%B3%81"><span class="toc-text">常見狀況</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%8C%E6%88%90"><span class="toc-text">完成</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AA%B2%E5%BE%8C%E6%8C%91%E6%88%B0"><span class="toc-text">課後挑戰</span></a></li></ol>
+    </div>
+  </section>
+
+
+  
+  
+
+<section class="widget  list desktop mobile shadow floatable blur">
+  
+  <header>
+    
+      <a href='/course/restfulapivue-lab/'><i class="fa-solid fa-flask fa-fw" aria-hidden="true"></i><span class='name'>實驗教案</span></a>
+    
+  </header>
+
+
+  <div class='content'>
+    <ul class="list entry navigation">
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/014-2888973133" href="/course/restfulapivue-lab/014-2888973133"
+          
+          
+          active-action="action-courserestfulapivue-lab014-2888973133"
+          >
+          <div class='name'>
+            
+            Lab 14: Vuetify 01｜庫存管理系統
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/015-6153648518" href="/course/restfulapivue-lab/015-6153648518"
+          
+          
+          active-action="action-courserestfulapivue-lab015-6153648518"
+          >
+          <div class='name'>
+            
+            Lab 15: Vuetify 02｜檔案式路由與商品詳情
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/016-5801240252" href="/course/restfulapivue-lab/016-5801240252"
+          
+          
+          active-action="action-courserestfulapivue-lab016-5801240252"
+          >
+          <div class='name'>
+            
+            Lab 16: Vuetify 03｜響應式庫存介面
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/017-7716088808" href="/course/restfulapivue-lab/017-7716088808"
+          
+          
+          active-action="action-courserestfulapivue-lab017-7716088808"
+          >
+          <div class='name'>
+            
+            Lab 17: Vuetify 04｜Swagger UI 操作 Supabase Data API
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/018-2855336226" href="/course/restfulapivue-lab/018-2855336226"
+          
+          
+          active-action="action-courserestfulapivue-lab018-2855336226"
+          >
+          <div class='name'>
+            
+            Lab 18: Vuetify 05｜用 Axios 查詢 Supabase 商品
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/019-4957610935" href="/course/restfulapivue-lab/019-4957610935"
+          
+          
+          active-action="action-courserestfulapivue-lab019-4957610935"
+          >
+          <div class='name'>
+            
+            Lab 19: Vuetify 06｜用 Pinia 共享商品、分類與庫存狀態
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/020-4741049386" href="/course/restfulapivue-lab/020-4741049386"
+          
+          
+          active-action="action-courserestfulapivue-lab020-4741049386"
+          >
+          <div class='name'>
+            
+            Lab 20: Vuetify 07｜商品表單與持久化 CRUD
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/021-3729699233" href="/course/restfulapivue-lab/021-3729699233"
+          
+          
+          active-action="action-courserestfulapivue-lab021-3729699233"
+          >
+          <div class='name'>
+            
+            Lab 21: Vuetify 08｜重構 Axios 與 API Service
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/022-1926543607" href="/course/restfulapivue-lab/022-1926543607"
+          
+          
+          active-action="action-courserestfulapivue-lab022-1926543607"
+          >
+          <div class='name'>
+            
+            Lab 22: Vuetify 09｜用 Web History 部署到 GitHub Pages
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/023-2212935027" href="/course/restfulapivue-lab/023-2212935027"
+          
+          
+          active-action="action-courserestfulapivue-lab023-2212935027"
+          >
+          <div class='name'>
+            
+            Lab 23: Vuetify 10｜登入、JWT 與 Refresh Token
+          </div>
+          
+        </a></li>
+      
+        <li><a class="flat-box" title="/course/restfulapivue-lab/024-6819557166" href="/course/restfulapivue-lab/024-6819557166"
+          
+          
+          active-action="action-courserestfulapivue-lab024-6819557166"
+          >
+          <div class='name'>
+            
+            Lab 24: Vuetify 11｜自動續期、401 重試與資料列授權
+          </div>
+          
+        </a></li>
+      
+    </ul>
+  </div>
+</section>
 
   
 
@@ -4196,6 +4536,8 @@ document.addEventListener('DOMContentLoaded', function () {
 <div class="widget pjax"><!-- pjax占位 webinfo--></div>
 
 <div class="widget pjax"><!-- pjax占位 lastupdate--></div>
+
+<div class="widget pjax"><!-- pjax占位 recent--></div>
 
 <div class="widget pjax"><!-- pjax占位 tree--></div>
 
